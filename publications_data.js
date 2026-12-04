@@ -1,11 +1,11 @@
 /**
  * 许晖课题组 (xuhuilab.com) 论文成果与多维筛选数据包
- * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月04日
+ * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月05日
  */
 window.XH_PUBLICATIONS_DATA = {
   "meta": {
     "total": 521,
-    "updated_at": "2026年12月04日",
+    "updated_at": "2026年12月05日",
     "source": "Clarivate Web of Science (核心合集)",
     "selected_count": 32,
     "esi_count": 27,
@@ -3641,7 +3641,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.fuel.2024.131716",
       "url": "https://doi.org/10.1016/j.fuel.2024.131716",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001231804700001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 90,
+      "citations": 91,
       "is_first_author": true,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -3853,7 +3853,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.jcis.2023.04.123",
       "url": "https://doi.org/10.1016/j.jcis.2023.04.123",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000996416000001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 92,
+      "citations": 93,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4237,7 +4237,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.nanoen.2023.108363",
       "url": "https://doi.org/10.1016/j.nanoen.2023.108363",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000971162900001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 198,
+      "citations": 199,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -5165,7 +5165,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.cej.2023.141841",
       "url": "https://doi.org/10.1016/j.cej.2023.141841",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000965661900001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 91,
+      "citations": 92,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -6558,7 +6558,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1002/anie.202211396",
       "url": "https://doi.org/10.1002/anie.202211396",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000870761800001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 276,
+      "citations": 278,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -18651,7 +18651,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.jallcom.2011.06.100",
       "url": "https://doi.org/10.1016/j.jallcom.2011.06.100",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000293826800035&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 41,
+      "citations": 42,
       "is_first_author": true,
       "is_corr_author": false,
       "is_first_or_corr": true,
