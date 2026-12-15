@@ -11654,5 +11654,21 @@
     "page": "181804",
     "is_first_author": false,
     "is_corr_author": true
+  },
+  "10.1002/bit.70449": {
+    "topics": [
+      {
+        "id": "env",
+        "name_cn": "环境催化",
+        "name_en": "Environmental Catalysis"
+      }
+    ],
+    "title": "Nano-Fe2O3Enhances Carbon Utilization for Nitrogen Removal in Modified Basalt Fiber Bio-Nests",
+    "journal": "Biotechnology and Bioengineering",
+    "volume": "",
+    "issue": "",
+    "page": "bit.70449",
+    "is_first_author": false,
+    "is_corr_author": false
   }
 }
