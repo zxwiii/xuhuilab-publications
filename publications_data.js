@@ -1,11 +1,11 @@
 /**
  * 许晖课题组 (xuhuilab.com) 论文成果与多维筛选数据包
- * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月19日
+ * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月20日
  */
 window.XH_PUBLICATIONS_DATA = {
   "meta": {
     "total": 522,
-    "updated_at": "2026年12月19日",
+    "updated_at": "2026年12月20日",
     "source": "Clarivate Web of Science (核心合集)",
     "selected_count": 32,
     "esi_count": 27,
@@ -1358,7 +1358,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1002/anie.202425439",
       "url": "https://doi.org/10.1002/anie.202425439",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001456378700042&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 331,
+      "citations": 332,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -3264,7 +3264,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1038/s41560-023-01415-4",
       "url": "https://doi.org/10.1038/s41560-023-01415-4",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001137088500002&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 283,
+      "citations": 284,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4972,7 +4972,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.jcis.2023.08.029",
       "url": "https://doi.org/10.1016/j.jcis.2023.08.029",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001064961300001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 36,
+      "citations": 37,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -15018,7 +15018,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1021/acs.langmuir.5b04308",
       "url": "https://doi.org/10.1021/acs.langmuir.5b04308",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000371371600018&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 137,
+      "citations": 138,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
