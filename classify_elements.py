@@ -15,7 +15,7 @@ SKIP = re.compile(r"^(CO2|CO|H2|O2|O3|N2|H2O2?|CH4|C2H4|C2H6|C2|C3|C4|C60|CH3OH|
 
 # 用文字写出来的材料
 WORDS = [(re.compile(p, re.I), f) for p, f in [
-    (r"carbon nitride|\bCNNTs?\b", "C3N4"), (r"black phosph|phosphorene", "P"), (r"boron nitride", "BN"), (r"graphene|\br?GO\b", "石墨烯"),
+    (r"half[- ]?metallic carbon nitride|\bC\(CN\)3", "C4N3"), (r"(?<!half-metallic )(?<!half metallic )carbon nitride|\bCNNTs?\b|\b(?-i:PCN)\b(?!-\d)", "C3N4"), (r"black phosph|phosphorene|\b(?-i:BP)\b", "P"), (r"boron nitride", "BN"), (r"graphene|\br?GO\b", "石墨烯"),
     (r"\bMXenes?\b", "Ti3C2"), (r"\bsilver\b(?! ions)", "Ag"), (r"\bgold\b", "Au"), (r"\bcopper\b(?! ions|\(II\) ions)", "Cu"), (r"\bbismuth\b(?! (?:oxy|vanad|tungst|molyb|ferrit|phosph|subcarb))", "Bi"),
     (r"\bcobalt\b", "Co"), (r"\bnickel\b", "Ni"), (r"\biron\b", "Fe"), (r"\bplatinum\b", "Pt"), (r"\bpalladium\b", "Pd"), (r"\bruthenium\b", "Ru"), (r"\biridium\b", "Ir"), (r"\brhodium\b", "Rh"),
     (r"\bcerium\b|\bceria\b", "CeO2"), (r"titanium dioxide|titania", "TiO2"), (r"molybdenum di?sul(?:f|ph)ide", "MoS2"), (r"zinc oxide", "ZnO"), (r"tungsten (?:tri)?oxide", "WO3"),
@@ -89,6 +89,9 @@ def materials(text):
     for sym, name in DOPE:
         if re.search(rf"(?<![A-Za-z]){sym}(?:[,/] ?[A-Z][a-z]?)*[- ]?(?:co)?-?(?:doped|doping|modified|dopant|substituted)\b|\b(?i:{name})[- ](?i:(?:self-?|co-?)?(?:doped|doping|modified|dopant|rich|incorporat\w+|substitut\w+))|(?i:(?:doped|modified|doping) (?:with|of|by) {name}\b)", t):
             extra.append(sym)
+    # 碳点、碳纳米管只记碳元素
+    if re.search(r"\b(?i:carbon (?:quantum )?dots?|carbon nanotubes?|nanocarbons?|biomass carbon|porous carbon)\b|\bCQDs?\b|\b(?:MW|SW)?CNTs?\b", t):
+        extra.append("C")
     # “Al-doped”“Mg-loaded”：金属符号加掺杂、负载、修饰
     for sym in re.findall(r"(?<![A-Za-z\d])([A-Z][a-z]?)[- ](?:doped|loaded|modified|deposited|decorated|incorporated|dopant)\b", t):
         if sym in KNOWN and sym not in ("I", "As", "In", "No", "He", "Co"):
