@@ -20,6 +20,8 @@ import urllib.parse
 import socket
 from datetime import datetime, timezone, timedelta
 
+from classify_elements import classify
+
 if sys.platform.startswith('win'):
     try:
         sys.stdout.reconfigure(encoding='utf-8')
@@ -46,6 +48,39 @@ IMPACT_JSON_FILE = os.path.join(SCRIPT_DIR, "impact_metrics.json")
 IMPACT_JS_FILE = os.path.join(SCRIPT_DIR, "impact_data.js")
 PUBS_JSON_FILE = os.path.join(SCRIPT_DIR, "publications.json")
 PUBS_JS_FILE = os.path.join(SCRIPT_DIR, "publications_data.js")
+
+# 同名作者排除名单、论文的元素分类（首页元素周期表用）
+EXCLUDE_FILE = os.path.join(SCRIPT_DIR, "exclude_uids.txt")
+ELEMENTS_FIXED_FILE = os.path.join(SCRIPT_DIR, "elements_fixed.json")
+ELEMENTS_FILE = os.path.join(SCRIPT_DIR, "elements.json")
+
+def load_excluded_uids():
+    """读取同名作者排除名单，每行一个 WoS 编号，# 后面是说明"""
+    if not os.path.exists(EXCLUDE_FILE):
+        return set()
+    with open(EXCLUDE_FILE, "r", encoding="utf-8") as f:
+        return {line.split("#", 1)[0].strip() for line in f} - {""}
+
+def export_elements(publications, keywords, now_str):
+    """分过类的论文用固定结果，只给新文章分类，再导出首页要用的 elements.json"""
+    fixed = {}
+    if os.path.exists(ELEMENTS_FIXED_FILE):
+        with open(ELEMENTS_FIXED_FILE, "r", encoding="utf-8") as f:
+            fixed = json.load(f)
+    new = [p for p in publications if p["uid"] not in fixed]
+    for p in new:
+        c = classify(p["title"], keywords.get(p["uid"], []))
+        fixed[p["uid"]] = {"title": re.sub(r"<[^>]+>", "", p["title"]), "els": " ".join(c["els"]), "mats": " ".join(m for m in c["mats"] if m not in ("离子液体", "MOF", "AgX")), "use": " ".join(c["use"])}
+        print(f"[Elements] 新文章分类: {fixed[p['uid']]['els'] or '没认出元素'} | {fixed[p['uid']]['title'][:80]}")
+    if new:
+        with open(ELEMENTS_FIXED_FILE, "w", encoding="utf-8", newline="\n") as f:
+            f.write("{\n" + ",\n".join(json.dumps(u) + ": " + json.dumps(v, ensure_ascii=False) for u, v in fixed.items()) + "\n}\n")
+    # 代表作在前，其余按被引从高到低；首页点开元素时按这个顺序列论文
+    rows = sorted(publications, key=lambda p: (not p["is_selected"], -p["citations"], p["uid"]))
+    papers = [{"t": p["title"], "j": p["journal"], "y": p["year"], "u": p["url"], "e": f["els"], "m": f["mats"], "k": f["use"]} for p in rows for f in [fixed[p["uid"]]] if f["els"]]
+    with open(ELEMENTS_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps({"updated": now_str}, ensure_ascii=False)[:-1] + ', "papers": [\n' + ",\n".join(json.dumps(p, ensure_ascii=False) for p in papers) + "\n]}\n")
+    print(f"[Elements] 已导出 {len({e for p in papers for e in p['e'].split()})} 种元素、{len(papers)} 篇论文，本次新分类 {len(new)} 篇")
 
 def load_api_keys():
     """安全读取 API Keys (严格禁止明文硬编码提交到远程仓库)"""
@@ -543,6 +578,13 @@ def run_sync():
         print("[Error] 未获取到有效 WoS 数据，终止同步。")
         return
 
+    # 跳过同名作者的论文，后面的篇数、被引和 H 指数都不含它们
+    excluded = load_excluded_uids()
+    before = len(wos_hits)
+    wos_hits = [h for h in wos_hits if h.get('uid') not in excluded]
+    print(f"[Exclude] 排除同名作者论文 {before - len(wos_hits)} 篇，保留 {len(wos_hits)} 篇")
+    keywords_by_uid = {}
+
     citation_counts = []
     processed_publications = []
     beijing_tz = timezone(timedelta(hours=8))
@@ -640,6 +682,7 @@ def run_sync():
         author_keywords = kw_node.get('authorKeywords', [])
         clean_kws = [re.sub(r'<[^>]+>', '', kw) for kw in author_keywords if kw]
         kws_str = " ".join(clean_kws)
+        keywords_by_uid[uid] = clean_kws
         match_corpus = f"{clean_title_text} {kws_str} {journal}".lower()
 
         matched_topics = []
@@ -864,6 +907,13 @@ def run_sync():
         f.write(";\n")
 
     print(f"[Export] 模块二数据文件生成完毕: {PUBS_JS_FILE}")
+
+    # 8. 元素分类出错时不影响上面的论文数据
+    try:
+        export_elements(processed_publications, keywords_by_uid, now_str)
+    except Exception as e:
+        print(f"[Warn] 元素分类失败，沿用上一次的 elements.json: {e}")
+
     print("=" * 70)
     print("🎉 恭喜！Web of Science 全量权威同步完成！")
     print("=" * 70)

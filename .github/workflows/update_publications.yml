@@ -36,7 +36,7 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git rm --cached --ignore-unmatch wos_keys.json || true
-          git add publications.json publications_data.js impact_data.js impact_metrics.json wos_fixed_metadata.json crossref_cache.json xh.txt selected_doi.txt esi_top_1_percent.txt
+          git add publications.json publications_data.js impact_data.js impact_metrics.json wos_fixed_metadata.json crossref_cache.json xh.txt selected_doi.txt esi_top_1_percent.txt elements.json elements_fixed.json
           if git diff --staged --quiet; then
             echo "No changes detected. Everything is up to date."
             echo "has_changes=false" >> $GITHUB_OUTPUT
@@ -61,3 +61,4 @@ jobs:
         run: |
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/impact_data.js" || true
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/publications_data.js" || true
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/elements.json" || true

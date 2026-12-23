@@ -1,0 +1,32 @@
+# 同名作者 Hui Xu 的论文，抓取时跳过，不计入篇数、被引和 H 指数
+# 每行一个 WoS 编号，# 后面是说明；要恢复某一篇，删掉那一行即可
+
+WOS:001238948800001  # Changzhou University | 2024 | Surface chemical microenvironment engineering of catalysts by organic molecules for boosti
+WOS:001508808500001  # China University of Mining and Technology | 2025 | Improving Electrocatalytic Activity and Durability of Cobalt-Free Bismuth Ferrite-Based Pe
+WOS:000561644200020  # Chongqing Technology and Business University | 2020 | Enhanced visible-light-driven photocatalytic hydrogen evolution and NO photo-oxidation cap
+WOS:000727078700001  # Fotile (China) | 2021 | Experimental Investigation of Unsteady Pressure Pulsation in New Type Dishwasher Pump with
+WOS:000766525200003  # Fotile (China) | 2022 | Investigation of Unsteady Pressure Pulsation in New Type Dishwasher Pump with Special Doub
+WOS:000858847700001  # Fotile (China) | 2022 | Orthogonal Optimization Design of the Compound Impeller for a New Type of Dishwasher Pump
+WOS:000940580400001  # Fotile (China) | 2023 | Parametric Analysis and Optimization Design of the Twin-Volute for a New Type of Dishwashe
+WOS:001026433800001  # Fotile (China) | 2022 | Numerical Analysis of a New Type of Dishwasher Pump for Different Rotation Speeds of the V
+WOS:001504633600004  # Ningbo University of Technology | 2025 | A novel biochar supported dual-flame-retardant composite phase change material (PCM) for b
+WOS:000431624300008  # Suzhou University of Technology | 2018 | Carbon Nanorod-MoS2 Core-Sheath Heterostructure and Its Electrochemical Properties over Va
+WOS:000484789100070  # Suzhou University of Technology | 2020 | Effect of Acid Leaching on Silicon Nanoparticles and Their Electrochemical Performance in 
+WOS:000395726500083  # University of Virginia | 2017 | Nature of Catalytically Active Sites in the Supported WO3/ZrO2 Solid Acid System: A Curren
+WOS:001473145300001  # Xi'an Jiaotong University | 2025 | Three dimensional topological porous carbon/carbon nanotube/graphene matrix decorated with
+WOS:000393267700094  # Xinjiang University | 2017 | Solid-state chemical synthesis and xylene-sensing properties of α-MoO3 arrays assembled by
+WOS:000404310800035  # Xinjiang University | 2017 | Green solid-state chemical synthesis and excellent xylene-detecting behaviors of Y-doped α
+WOS:000427808900055  # Xinjiang University | 2018 | The formation of visible light-driven Ag/Ag2O photocatalyst with excellent property of pho
+WOS:000430762200046  # Xinjiang University | 2018 | A construction of Ag-modified raspberry-like AgCl/Ag2WO4 with excellent visible-light phot
+WOS:000476961800011  # Xinjiang University | 2019 | In-situ solid-state synthesis and regulation of Ag2O/Ag2CO3 heterojunctions with promoted 
+WOS:001057852900001  # Yancheng Institute of Technology | 2023 | Carbonized polymer dots modified ZnIn2S4 microspheres for visible-light-driven hydrogen ev
+WOS:000442616800052  # Yancheng Teachers University | 2018 | Facile hydrothermal synthesis of ternary Ni-Co-Se/carbon nanotube nanocomposites as advanc
+WOS:000395862400031  # Yangtze Normal University；Washington State University | 2017 | Preparation and Properties of Hydrogels Based on PEGylated Lignosulfonate Amine
+WOS:000327004300039  # Yangzhou University | 2013 | Measurement and calculation of solid-liquid phase equilibrium for ternary 4-chlorophthalic
+WOS:000334003400015  # Yangzhou University | 2014 | Vapor pressure and isobaric vapor-liquid equilibrium for dichloronitrobenzene isomers
+WOS:000425289200008  # Yangzhou University | 2018 | Gene expression profile and long non-coding RNA analysis, using RNA-Seq, in chicken embryo
+WOS:000462639100061  # Yangzhou University | 2019 | Expression profiles of long noncoding RNAs associated with the NSUN2 gene in HepG2 cells
+WOS:000463972700007  # Yangzhou University | 2019 | Effects of NSUN2 deficiency on the mRNA 5-methylcytosine modification and gene expression 
+WOS:000506410000010  # Yangzhou University | 2019 | Depletion of TRDMT1 affects 5-methylcytosine modification of mRNA and inhibits HEK293 cell
+WOS:000572714000008  # Yangzhou University | 2020 | Aberrant NSUN2-mediated m5C modification of H19 lncRNA is associated with poor differentia
+WOS:000634800100016  # Yangzhou University | 2021 | A critical introduction to language evolution: Current controversies and future prospects

@@ -1,24 +1,24 @@
 /**
  * 许晖课题组 (xuhuilab.com) 论文成果与多维筛选数据包
- * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月23日
+ * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月24日
  */
 window.XH_PUBLICATIONS_DATA = {
   "meta": {
-    "total": 522,
-    "updated_at": "2026年12月23日",
+    "total": 493,
+    "updated_at": "2026年12月24日",
     "source": "Clarivate Web of Science (核心合集)",
-    "selected_count": 32,
+    "selected_count": 30,
     "esi_count": 27,
-    "first_or_corr_count": 281,
+    "first_or_corr_count": 277,
     "journal_stats": {
       "Nat. Energy": 1,
       "Nat. Commun.": 1,
       "Angew. Chem.": 5,
       "AIChE J.": 2,
       "CES": 3,
-      "ACS Catal.": 7,
+      "ACS Catal.": 6,
       "ACS Nano": 2,
-      "AFM": 3,
+      "AFM": 2,
       "Adv. Energy Mater.": 2,
       "Appl. Catal. B": 33,
       "Nano Energy": 4,
@@ -29,41 +29,41 @@ window.XH_PUBLICATIONS_DATA = {
       "Small": 7
     },
     "topic_stats": {
-      "photocat": 378,
+      "photocat": 373,
       "co2": 82,
-      "electrocat": 69,
-      "c3n4_2d": 289,
-      "env": 154,
-      "materials": 31,
-      "energy": 105,
+      "electrocat": 65,
+      "c3n4_2d": 286,
+      "env": 153,
+      "materials": 14,
+      "energy": 103,
       "ionic": 40,
-      "biomass": 19,
-      "battery": 19
+      "biomass": 18,
+      "battery": 15
     },
     "topics_sorted": [
       {
         "id": "photocat",
         "name_cn": "光催化",
         "name_en": "Photocatalysis",
-        "count": 378
+        "count": 373
       },
       {
         "id": "c3n4_2d",
         "name_cn": "碳氮材料与二维半导体",
         "name_en": "Carbon Nitride & 2D Materials",
-        "count": 289
+        "count": 286
       },
       {
         "id": "env",
         "name_cn": "环境催化",
         "name_en": "Environmental Catalysis",
-        "count": 154
+        "count": 153
       },
       {
         "id": "energy",
         "name_cn": "太阳能转化与绿氢",
         "name_en": "Solar Energy & Hydrogen",
-        "count": 105
+        "count": 103
       },
       {
         "id": "co2",
@@ -75,7 +75,7 @@ window.XH_PUBLICATIONS_DATA = {
         "id": "electrocat",
         "name_cn": "电催化",
         "name_en": "Electrocatalysis",
-        "count": 69
+        "count": 65
       },
       {
         "id": "ionic",
@@ -84,22 +84,22 @@ window.XH_PUBLICATIONS_DATA = {
         "count": 40
       },
       {
-        "id": "materials",
-        "name_cn": "功能材料与基础研究",
-        "name_en": "Advanced Functional Materials",
-        "count": 31
-      },
-      {
         "id": "biomass",
         "name_cn": "生物质转化与有机合成",
         "name_en": "Biomass & Organic Synthesis",
-        "count": 19
+        "count": 18
       },
       {
         "id": "battery",
         "name_cn": "电池与储能",
         "name_en": "Batteries & Energy Storage",
-        "count": 19
+        "count": 15
+      },
+      {
+        "id": "materials",
+        "name_cn": "功能材料与基础研究",
+        "name_en": "Advanced Functional Materials",
+        "count": 14
       }
     ]
   },
@@ -137,7 +137,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 522
+      "index": 493
     },
     {
       "uid": "WOS:001842817000001",
@@ -176,7 +176,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Angew. Chem."
       ],
-      "index": 521
+      "index": 492
     },
     {
       "uid": "WOS:001794516400001",
@@ -220,7 +220,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "CES"
       ],
-      "index": 520
+      "index": 491
     },
     {
       "uid": "WOS:001938505600001",
@@ -250,7 +250,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 519
+      "index": 490
     },
     {
       "uid": "WOS:001884655400001",
@@ -287,7 +287,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 518
+      "index": 489
     },
     {
       "uid": "WOS:001718265400001",
@@ -322,7 +322,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 517
+      "index": 488
     },
     {
       "uid": "WOS:001668263100001",
@@ -362,7 +362,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 516
+      "index": 487
     },
     {
       "uid": "WOS:001799203100001",
@@ -397,7 +397,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 515
+      "index": 486
     },
     {
       "uid": "WOS:001708313100001",
@@ -436,7 +436,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AIChE J."
       ],
-      "index": 514
+      "index": 485
     },
     {
       "uid": "WOS:001795486900001",
@@ -475,7 +475,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 513
+      "index": 484
     },
     {
       "uid": "WOS:001702248400001",
@@ -517,7 +517,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 512
+      "index": 483
     },
     {
       "uid": "WOS:001754298800001",
@@ -547,7 +547,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 511
+      "index": 482
     },
     {
       "uid": "WOS:001643696100001",
@@ -581,7 +581,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 510
+      "index": 481
     },
     {
       "uid": "WOS:001576844100002",
@@ -616,7 +616,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 509
+      "index": 480
     },
     {
       "uid": "WOS:001602888400001",
@@ -658,7 +658,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 508
+      "index": 479
     },
     {
       "uid": "WOS:001719785600004",
@@ -692,7 +692,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Nat. Commun."
       ],
-      "index": 507
+      "index": 478
     },
     {
       "uid": "WOS:001684176600001",
@@ -729,7 +729,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 506
+      "index": 477
     },
     {
       "uid": "WOS:001679862900005",
@@ -769,7 +769,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 505
+      "index": 476
     },
     {
       "uid": "WOS:001706065800001",
@@ -806,7 +806,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 504
+      "index": 475
     },
     {
       "uid": "WOS:001736549700001",
@@ -836,7 +836,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 503
+      "index": 474
     },
     {
       "uid": "WOS:001486305700001",
@@ -871,7 +871,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 502
+      "index": 473
     },
     {
       "uid": "WOS:001565595700001",
@@ -901,7 +901,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 501
+      "index": 472
     },
     {
       "uid": "WOS:001602535100001",
@@ -931,7 +931,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 500
+      "index": 471
     },
     {
       "uid": "WOS:001589640700023",
@@ -963,7 +963,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 499
+      "index": 470
     },
     {
       "uid": "WOS:001599333800001",
@@ -998,7 +998,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 498
+      "index": 469
     },
     {
       "uid": "WOS:001606055100005",
@@ -1038,46 +1038,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 497
-    },
-    {
-      "uid": "WOS:001508808500001",
-      "title": "Improving Electrocatalytic Activity and Durability of Cobalt-Free Bismuth Ferrite-Based Perovskite Oxygen Electrode for Reversible Solid Oxide Cells",
-      "authors": "Ning Sun, Guangjun Zhang, Jiancheng Wang, Guozhu Zheng, <strong>Hui Xu</strong>, Yating Zhang, Lang Xu, Fangjun Jin, Ting Chen, Shaorong Wang",
-      "journal": "Advanced Functional Materials",
-      "year": 2025,
-      "year_group": "2025",
-      "date": "2025-NOV",
-      "volume": "35",
-      "issue": "48",
-      "page": "2509535",
-      "doi": "10.1002/adfm.202509535",
-      "url": "https://doi.org/10.1002/adfm.202509535",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001508808500001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 15,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "c3n4_2d",
-          "name_cn": "碳氮材料与二维半导体",
-          "name_en": "Carbon Nitride & 2D Materials"
-        },
-        {
-          "id": "electrocat",
-          "name_cn": "电催化",
-          "name_en": "Electrocatalysis"
-        }
-      ],
-      "is_selected": true,
-      "is_esi": false,
-      "badges": [
-        "Selected",
-        "代表作",
-        "AFM"
-      ],
-      "index": 496
+      "index": 468
     },
     {
       "uid": "WOS:001423333600001",
@@ -1122,7 +1083,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 495
+      "index": 467
     },
     {
       "uid": "WOS:001422207900001",
@@ -1152,7 +1113,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 494
+      "index": 466
     },
     {
       "uid": "WOS:001421567000001",
@@ -1192,7 +1153,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 493
+      "index": 465
     },
     {
       "uid": "WOS:001485359300001",
@@ -1208,7 +1169,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1021/acscatal.5c01086",
       "url": "https://doi.org/10.1021/acscatal.5c01086",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001485359300001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 114,
+      "citations": 115,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -1237,42 +1198,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "ACS Catal."
       ],
-      "index": 492
-    },
-    {
-      "uid": "WOS:001473145300001",
-      "title": "Three dimensional topological porous carbon/carbon nanotube/graphene matrix decorated with CoFe alloy for lithium sulfur batteries",
-      "authors": "Xuan Liu, Zhao Kong, Minmin Yuan, Guanghui Xu, Ruicheng Cao, Ana Xu, Peng Wan, Yifeng Xia, Hong Jin, <strong>Hui Xu</strong>",
-      "journal": "Carbon",
-      "year": 2025,
-      "year_group": "2025",
-      "date": "2025-MAY 10",
-      "volume": "239",
-      "issue": "",
-      "page": "120322",
-      "doi": "10.1016/j.carbon.2025.120322",
-      "url": "https://doi.org/10.1016/j.carbon.2025.120322",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001473145300001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 16,
-      "is_first_author": false,
-      "is_corr_author": true,
-      "is_first_or_corr": true,
-      "topics": [
-        {
-          "id": "c3n4_2d",
-          "name_cn": "碳氮材料与二维半导体",
-          "name_en": "Carbon Nitride & 2D Materials"
-        },
-        {
-          "id": "battery",
-          "name_cn": "电池与储能",
-          "name_en": "Batteries & Energy Storage"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 491
+      "index": 464
     },
     {
       "uid": "WOS:001462055300001",
@@ -1307,7 +1233,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 490
+      "index": 463
     },
     {
       "uid": "WOS:001427367200001",
@@ -1342,7 +1268,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 489
+      "index": 462
     },
     {
       "uid": "WOS:001456378700042",
@@ -1358,7 +1284,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1002/anie.202425439",
       "url": "https://doi.org/10.1002/anie.202425439",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001456378700042&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 334,
+      "citations": 335,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -1392,7 +1318,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 488
+      "index": 461
     },
     {
       "uid": "WOS:001368213200001",
@@ -1424,7 +1350,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 487
+      "index": 460
     },
     {
       "uid": "WOS:001416574300001",
@@ -1472,7 +1398,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 486
+      "index": 459
     },
     {
       "uid": "WOS:001505454200001",
@@ -1512,7 +1438,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 485
+      "index": 458
     },
     {
       "uid": "WOS:001436962200001",
@@ -1552,7 +1478,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 484
+      "index": 457
     },
     {
       "uid": "WOS:001412670400001",
@@ -1582,7 +1508,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 483
+      "index": 456
     },
     {
       "uid": "WOS:001469827000001",
@@ -1622,37 +1548,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 482
-    },
-    {
-      "uid": "WOS:001504633600004",
-      "title": "A novel biochar supported dual-flame-retardant composite phase change material (PCM) for building energy saving",
-      "authors": "Chaoen Li, Zhiwei Sun, JingJing Shao, <strong>Hui Xu</strong>, Chengzhi Guo, Jiahang Zhu, Xiaodong Wen, Jiayu Wu, Yin Tang, Jiang Wu, Dongjing Liu, Yang He",
-      "journal": "Construction and Building Materials",
-      "year": 2025,
-      "year_group": "2025",
-      "date": "2025-JUL 25",
-      "volume": "485",
-      "issue": "",
-      "page": "141953",
-      "doi": "10.1016/j.conbuildmat.2025.141953",
-      "url": "https://doi.org/10.1016/j.conbuildmat.2025.141953",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001504633600004&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 35,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 481
+      "index": 455
     },
     {
       "uid": "WOS:001525720200001",
@@ -1694,7 +1590,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 480
+      "index": 454
     },
     {
       "uid": "WOS:001209721500001",
@@ -1732,7 +1628,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Small"
       ],
-      "index": 479
+      "index": 453
     },
     {
       "uid": "WOS:001389967400001",
@@ -1767,7 +1663,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 478
+      "index": 452
     },
     {
       "uid": "WOS:001403565600001",
@@ -1797,7 +1693,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 477
+      "index": 451
     },
     {
       "uid": "WOS:001272109500001",
@@ -1827,7 +1723,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 476
+      "index": 450
     },
     {
       "uid": "WOS:001407945500001",
@@ -1866,7 +1762,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "CES"
       ],
-      "index": 475
+      "index": 449
     },
     {
       "uid": "WOS:001401915600001",
@@ -1901,7 +1797,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 474
+      "index": 448
     },
     {
       "uid": "WOS:001398424300001",
@@ -1941,7 +1837,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 473
+      "index": 447
     },
     {
       "uid": "WOS:001344447900001",
@@ -1981,7 +1877,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 472
+      "index": 446
     },
     {
       "uid": "WOS:001492321700005",
@@ -2016,7 +1912,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 471
+      "index": 445
     },
     {
       "uid": "WOS:001324365500001",
@@ -2053,7 +1949,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 470
+      "index": 444
     },
     {
       "uid": "WOS:001529858400004",
@@ -2088,7 +1984,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 469
+      "index": 443
     },
     {
       "uid": "WOS:001625431700021",
@@ -2125,7 +2021,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 468
+      "index": 442
     },
     {
       "uid": "WOS:001599451500001",
@@ -2141,7 +2037,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1002/cssc.202501842",
       "url": "https://doi.org/10.1002/cssc.202501842",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001599451500001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 11,
+      "citations": 12,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -2160,7 +2056,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 467
+      "index": 441
     },
     {
       "uid": "WOS:001600363000002",
@@ -2205,7 +2101,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 466
+      "index": 440
     },
     {
       "uid": "WOS:001456594400001",
@@ -2243,7 +2139,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 465
+      "index": 439
     },
     {
       "uid": "WOS:001441436100001",
@@ -2285,7 +2181,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 464
+      "index": 438
     },
     {
       "uid": "WOS:001485544000001",
@@ -2317,7 +2213,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 463
+      "index": 437
     },
     {
       "uid": "WOS:001428197900001",
@@ -2357,7 +2253,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 462
+      "index": 436
     },
     {
       "uid": "WOS:001471386600001",
@@ -2396,7 +2292,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 461
+      "index": 435
     },
     {
       "uid": "WOS:001397250600001",
@@ -2431,7 +2327,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 460
+      "index": 434
     },
     {
       "uid": "WOS:001264976800001",
@@ -2461,7 +2357,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 459
+      "index": 433
     },
     {
       "uid": "WOS:001265010500001",
@@ -2496,7 +2392,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 458
+      "index": 432
     },
     {
       "uid": "WOS:001284046700001",
@@ -2541,7 +2437,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 457
+      "index": 431
     },
     {
       "uid": "WOS:001232046600001",
@@ -2576,7 +2472,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 456
+      "index": 430
     },
     {
       "uid": "WOS:001263857700001",
@@ -2611,7 +2507,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 455
+      "index": 429
     },
     {
       "uid": "WOS:001217436100001",
@@ -2651,7 +2547,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 454
+      "index": 428
     },
     {
       "uid": "WOS:001271734300001",
@@ -2686,7 +2582,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 453
+      "index": 427
     },
     {
       "uid": "WOS:001272580700001",
@@ -2725,7 +2621,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "CES"
       ],
-      "index": 452
+      "index": 426
     },
     {
       "uid": "WOS:001318849100001",
@@ -2760,7 +2656,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 451
+      "index": 425
     },
     {
       "uid": "WOS:001327423200001",
@@ -2790,7 +2686,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 450
+      "index": 424
     },
     {
       "uid": "WOS:001332741100001",
@@ -2827,7 +2723,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 449
+      "index": 423
     },
     {
       "uid": "WOS:001332615500001",
@@ -2864,7 +2760,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 448
+      "index": 422
     },
     {
       "uid": "WOS:001341133400006",
@@ -2899,7 +2795,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 447
+      "index": 421
     },
     {
       "uid": "WOS:001200527500001",
@@ -2934,7 +2830,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 446
+      "index": 420
     },
     {
       "uid": "WOS:001144545600001",
@@ -2971,7 +2867,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 445
+      "index": 419
     },
     {
       "uid": "WOS:001154776900001",
@@ -3001,7 +2897,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 444
+      "index": 418
     },
     {
       "uid": "WOS:001147353700001",
@@ -3036,7 +2932,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 443
+      "index": 417
     },
     {
       "uid": "WOS:001141059300001",
@@ -3081,7 +2977,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 442
+      "index": 416
     },
     {
       "uid": "WOS:001091757600001",
@@ -3123,7 +3019,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 441
+      "index": 415
     },
     {
       "uid": "WOS:001223772200001",
@@ -3153,7 +3049,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 440
+      "index": 414
     },
     {
       "uid": "WOS:001227027500001",
@@ -3183,7 +3079,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 439
+      "index": 413
     },
     {
       "uid": "WOS:001270087500001",
@@ -3213,7 +3109,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 438
+      "index": 412
     },
     {
       "uid": "WOS:001127126200001",
@@ -3248,7 +3144,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 437
+      "index": 411
     },
     {
       "uid": "WOS:001137088500002",
@@ -3288,7 +3184,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Nat. Energy"
       ],
-      "index": 436
+      "index": 410
     },
     {
       "uid": "WOS:001164703900001",
@@ -3333,7 +3229,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 435
+      "index": 409
     },
     {
       "uid": "WOS:001124694200001",
@@ -3368,7 +3264,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 434
+      "index": 408
     },
     {
       "uid": "WOS:001303908500001",
@@ -3403,7 +3299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 433
+      "index": 407
     },
     {
       "uid": "WOS:001383197500001",
@@ -3433,7 +3329,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 432
+      "index": 406
     },
     {
       "uid": "WOS:001366146200001",
@@ -3473,7 +3369,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 431
+      "index": 405
     },
     {
       "uid": "WOS:001358437600001",
@@ -3510,7 +3406,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 430
+      "index": 404
     },
     {
       "uid": "WOS:001267867300001",
@@ -3545,7 +3441,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 429
+      "index": 403
     },
     {
       "uid": "WOS:001325446800001",
@@ -3580,7 +3476,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 428
+      "index": 402
     },
     {
       "uid": "WOS:001243163600001",
@@ -3620,7 +3516,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 427
+      "index": 401
     },
     {
       "uid": "WOS:001238133000001",
@@ -3655,7 +3551,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 426
+      "index": 400
     },
     {
       "uid": "WOS:001231804700001",
@@ -3695,37 +3591,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 425
-    },
-    {
-      "uid": "WOS:001238948800001",
-      "title": "Surface chemical microenvironment engineering of catalysts by organic molecules for boosting electrocatalytic reaction",
-      "authors": "Xianxu Chu, Lu Wang, Junru Li, <strong>Hui Xu</strong>",
-      "journal": "Chinese Chemical Letters",
-      "year": 2024,
-      "year_group": "2024",
-      "date": "2024-AUG",
-      "volume": "35",
-      "issue": "8",
-      "page": "109105",
-      "doi": "10.1016/j.cclet.2023.109105",
-      "url": "https://doi.org/10.1016/j.cclet.2023.109105",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001238948800001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 20,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "electrocat",
-          "name_cn": "电催化",
-          "name_en": "Electrocatalysis"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 424
+      "index": 399
     },
     {
       "uid": "WOS:001184167500001",
@@ -3765,7 +3631,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 423
+      "index": 398
     },
     {
       "uid": "WOS:001158323100001",
@@ -3805,7 +3671,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 422
+      "index": 397
     },
     {
       "uid": "WOS:001217483300001",
@@ -3837,7 +3703,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 421
+      "index": 396
     },
     {
       "uid": "WOS:001197543400001",
@@ -3867,7 +3733,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 420
+      "index": 395
     },
     {
       "uid": "WOS:000996416000001",
@@ -3907,7 +3773,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 419
+      "index": 394
     },
     {
       "uid": "WOS:000972815900001",
@@ -3942,7 +3808,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 418
+      "index": 393
     },
     {
       "uid": "WOS:001059781800001",
@@ -3977,7 +3843,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 417
+      "index": 392
     },
     {
       "uid": "WOS:001002401100001",
@@ -4014,7 +3880,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 416
+      "index": 391
     },
     {
       "uid": "WOS:001235118200001",
@@ -4054,7 +3920,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 415
+      "index": 390
     },
     {
       "uid": "WOS:000996712100001",
@@ -4094,7 +3960,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 414
+      "index": 389
     },
     {
       "uid": "WOS:000972334900001",
@@ -4139,7 +4005,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 413
+      "index": 388
     },
     {
       "uid": "WOS:000950416700001",
@@ -4181,7 +4047,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 412
+      "index": 387
     },
     {
       "uid": "WOS:000924178900001",
@@ -4221,7 +4087,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 411
+      "index": 386
     },
     {
       "uid": "WOS:000999059800001",
@@ -4251,7 +4117,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 410
+      "index": 385
     },
     {
       "uid": "WOS:000971162900001",
@@ -4286,7 +4152,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Nano Energy"
       ],
-      "index": 409
+      "index": 384
     },
     {
       "uid": "WOS:000964040000001",
@@ -4302,7 +4168,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.molliq.2023.121650",
       "url": "https://doi.org/10.1016/j.molliq.2023.121650",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000964040000001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 25,
+      "citations": 26,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4321,7 +4187,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 408
+      "index": 383
     },
     {
       "uid": "WOS:001042725800001",
@@ -4366,7 +4232,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 407
+      "index": 382
     },
     {
       "uid": "WOS:001053512700001",
@@ -4408,7 +4274,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 406
+      "index": 381
     },
     {
       "uid": "WOS:000882026700002",
@@ -4448,7 +4314,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 405
+      "index": 380
     },
     {
       "uid": "WOS:000915478600001",
@@ -4488,7 +4354,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 404
+      "index": 379
     },
     {
       "uid": "WOS:000885888200002",
@@ -4504,7 +4370,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.fuel.2022.126021",
       "url": "https://doi.org/10.1016/j.fuel.2022.126021",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000885888200002&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 33,
+      "citations": 34,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4518,7 +4384,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 403
+      "index": 378
     },
     {
       "uid": "WOS:000862854800002",
@@ -4561,7 +4427,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 402
+      "index": 377
     },
     {
       "uid": "WOS:000876181700004",
@@ -4596,7 +4462,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 401
+      "index": 376
     },
     {
       "uid": "WOS:000910944500005",
@@ -4633,7 +4499,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 400
+      "index": 375
     },
     {
       "uid": "WOS:000867133600002",
@@ -4671,7 +4537,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 399
+      "index": 374
     },
     {
       "uid": "WOS:000891624200001",
@@ -4706,7 +4572,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 398
+      "index": 373
     },
     {
       "uid": "WOS:000890482200002",
@@ -4746,7 +4612,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 397
+      "index": 372
     },
     {
       "uid": "WOS:000897679200001",
@@ -4781,37 +4647,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 396
-    },
-    {
-      "uid": "WOS:000940580400001",
-      "title": "Parametric Analysis and Optimization Design of the Twin-Volute for a New Type of Dishwasher Pump",
-      "authors": "Haichao Sun, <strong>Hui Xu</strong>, Yanjun Li, Xikun Wang, Yalin Li",
-      "journal": "Processes",
-      "year": 2023,
-      "year_group": "2023",
-      "date": "2023-FEB",
-      "volume": "11",
-      "issue": "2",
-      "page": "305",
-      "doi": "10.3390/pr11020305",
-      "url": "https://doi.org/10.3390/pr11020305",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000940580400001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 5,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 395
+      "index": 371
     },
     {
       "uid": "WOS:000908345000003",
@@ -4846,7 +4682,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 394
+      "index": 370
     },
     {
       "uid": "WOS:000909634800001",
@@ -4886,7 +4722,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 393
+      "index": 369
     },
     {
       "uid": "WOS:001107114100001",
@@ -4926,7 +4762,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 392
+      "index": 368
     },
     {
       "uid": "WOS:001069752900001",
@@ -4942,7 +4778,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.seppur.2023.124826",
       "url": "https://doi.org/10.1016/j.seppur.2023.124826",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001069752900001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 11,
+      "citations": 12,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4956,7 +4792,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 391
+      "index": 367
     },
     {
       "uid": "WOS:001064961300001",
@@ -4991,7 +4827,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 390
+      "index": 366
     },
     {
       "uid": "WOS:001119696000001",
@@ -5028,7 +4864,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 389
+      "index": 365
     },
     {
       "uid": "WOS:001104701800001",
@@ -5063,42 +4899,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 388
-    },
-    {
-      "uid": "WOS:001057852900001",
-      "title": "Carbonized polymer dots modified ZnIn2S4 microspheres for visible-light-driven hydrogen evolution promotion performance",
-      "authors": "Beibei Zhang, Wen Xiao, Jiawei Hu, Jinhong Liu, <strong>Hui Xu</strong>, Xueqing Zheng, Wuyou Wang, Haibo Wu, Xinguo Xi, Pengyu Dong, Hongbing Ji",
-      "journal": "Journal of Colloid and Interface Science",
-      "year": 2023,
-      "year_group": "2023",
-      "date": "2023-DEC",
-      "volume": "651",
-      "issue": "",
-      "page": "948-958",
-      "doi": "10.1016/j.jcis.2023.08.057",
-      "url": "https://doi.org/10.1016/j.jcis.2023.08.057",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001057852900001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 24,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        },
-        {
-          "id": "energy",
-          "name_cn": "太阳能转化与绿氢",
-          "name_en": "Solar Energy & Hydrogen"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 387
+      "index": 364
     },
     {
       "uid": "WOS:001120836200001",
@@ -5140,7 +4941,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "ESI Top 1%"
       ],
-      "index": 386
+      "index": 363
     },
     {
       "uid": "WOS:001074868300001",
@@ -5179,7 +4980,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AIChE J."
       ],
-      "index": 385
+      "index": 362
     },
     {
       "uid": "WOS:000965661900001",
@@ -5222,7 +5023,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 384
+      "index": 361
     },
     {
       "uid": "WOS:000928317600001",
@@ -5262,7 +5063,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 383
+      "index": 360
     },
     {
       "uid": "WOS:000998467800001",
@@ -5307,7 +5108,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 382
+      "index": 359
     },
     {
       "uid": "WOS:000848125000001",
@@ -5342,7 +5143,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 381
+      "index": 358
     },
     {
       "uid": "WOS:000855187600011",
@@ -5382,37 +5183,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 380
-    },
-    {
-      "uid": "WOS:000858847700001",
-      "title": "Orthogonal Optimization Design of the Compound Impeller for a New Type of Dishwasher Pump",
-      "authors": "Yanjun Li, Haichao Sun, <strong>Hui Xu</strong>, Xikun Wang, Yalin Li",
-      "journal": "Processes",
-      "year": 2022,
-      "year_group": "2022",
-      "date": "2022-SEP",
-      "volume": "10",
-      "issue": "9",
-      "page": "1813",
-      "doi": "10.3390/pr10091813",
-      "url": "https://doi.org/10.3390/pr10091813",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000858847700001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 5,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 379
+      "index": 357
     },
     {
       "uid": "WOS:000810431400007",
@@ -5452,7 +5223,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 378
+      "index": 356
     },
     {
       "uid": "WOS:000862366800001",
@@ -5496,7 +5267,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 377
+      "index": 355
     },
     {
       "uid": "WOS:000861487200001",
@@ -5531,7 +5302,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 376
+      "index": 354
     },
     {
       "uid": "WOS:000861383200003",
@@ -5571,7 +5342,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 375
+      "index": 353
     },
     {
       "uid": "WOS:000860344100002",
@@ -5611,7 +5382,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 374
+      "index": 352
     },
     {
       "uid": "WOS:000813345200003",
@@ -5656,7 +5427,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 373
+      "index": 351
     },
     {
       "uid": "WOS:000870707800002",
@@ -5686,7 +5457,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 372
+      "index": 350
     },
     {
       "uid": "WOS:000749775800002",
@@ -5716,7 +5487,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 371
+      "index": 349
     },
     {
       "uid": "WOS:000779903900003",
@@ -5756,7 +5527,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 370
+      "index": 348
     },
     {
       "uid": "WOS:000779008100001",
@@ -5791,7 +5562,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 369
+      "index": 347
     },
     {
       "uid": "WOS:000778498500011",
@@ -5828,7 +5599,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 368
+      "index": 346
     },
     {
       "uid": "WOS:000755242300001",
@@ -5863,7 +5634,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 367
+      "index": 345
     },
     {
       "uid": "WOS:000780214300062",
@@ -5897,7 +5668,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Nano"
       ],
-      "index": 366
+      "index": 344
     },
     {
       "uid": "WOS:000809661700002",
@@ -5937,7 +5708,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 365
+      "index": 343
     },
     {
       "uid": "WOS:000734064600001",
@@ -5977,7 +5748,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 364
+      "index": 342
     },
     {
       "uid": "WOS:000794046700001",
@@ -6007,7 +5778,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 363
+      "index": 341
     },
     {
       "uid": "WOS:000736579100006",
@@ -6042,7 +5813,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 362
+      "index": 340
     },
     {
       "uid": "WOS:000772010800007",
@@ -6077,7 +5848,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 361
+      "index": 339
     },
     {
       "uid": "WOS:000819477500001",
@@ -6126,7 +5897,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 360
+      "index": 338
     },
     {
       "uid": "WOS:000779727800002",
@@ -6142,7 +5913,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.cej.2022.135410",
       "url": "https://doi.org/10.1016/j.cej.2022.135410",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000779727800002&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 55,
+      "citations": 56,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -6158,7 +5929,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 359
+      "index": 337
     },
     {
       "uid": "WOS:000784203400004",
@@ -6198,7 +5969,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 358
+      "index": 336
     },
     {
       "uid": "WOS:000768644900001",
@@ -6238,7 +6009,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 357
+      "index": 335
     },
     {
       "uid": "WOS:000719496400001",
@@ -6278,7 +6049,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 356
+      "index": 334
     },
     {
       "uid": "WOS:000704395600011",
@@ -6313,67 +6084,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 355
-    },
-    {
-      "uid": "WOS:000766525200003",
-      "title": "Investigation of Unsteady Pressure Pulsation in New Type Dishwasher Pump with Special Double Tongue Volute",
-      "authors": "Jinfeng Zhang, Yilei Zhu, Yalin Li, Ping Huang, <strong>Hui Xu</strong>, Feng Zheng",
-      "journal": "Shock and Vibration",
-      "year": 2022,
-      "year_group": "2022",
-      "date": "2022-JAN 12",
-      "volume": "2022",
-      "issue": "",
-      "page": "9349432",
-      "doi": "10.1155/2022/9349432",
-      "url": "https://doi.org/10.1155/2022/9349432",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000766525200003&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 6,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 354
-    },
-    {
-      "uid": "WOS:001026433800001",
-      "title": "Numerical Analysis of a New Type of Dishwasher Pump for Different Rotation Speeds of the Volute",
-      "authors": "Chao Ning, Yalin Li, Ping Huang, <strong>Hui Xu</strong>, Feng Zheng",
-      "journal": "Frontiers in Energy Research",
-      "year": 2022,
-      "year_group": "2022",
-      "date": "2022-JAN 11",
-      "volume": "9",
-      "issue": "",
-      "page": "825159",
-      "doi": "10.3389/fenrg.2021.825159",
-      "url": "https://doi.org/10.3389/fenrg.2021.825159",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001026433800001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 5,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 353
+      "index": 333
     },
     {
       "uid": "WOS:000720135800004",
@@ -6418,7 +6129,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 352
+      "index": 332
     },
     {
       "uid": "WOS:000749969500008",
@@ -6453,7 +6164,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 351
+      "index": 331
     },
     {
       "uid": "WOS:000741145400004",
@@ -6490,7 +6201,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 350
+      "index": 330
     },
     {
       "uid": "WOS:000728401100003",
@@ -6532,7 +6243,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 349
+      "index": 329
     },
     {
       "uid": "WOS:000884761300002",
@@ -6572,7 +6283,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 348
+      "index": 328
     },
     {
       "uid": "WOS:000870761800001",
@@ -6588,7 +6299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1002/anie.202211396",
       "url": "https://doi.org/10.1002/anie.202211396",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000870761800001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 280,
+      "citations": 281,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -6612,7 +6323,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 347
+      "index": 327
     },
     {
       "uid": "WOS:000894101700001",
@@ -6642,7 +6353,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 346
+      "index": 326
     },
     {
       "uid": "WOS:000862898100004",
@@ -6682,7 +6393,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 345
+      "index": 325
     },
     {
       "uid": "WOS:000892520100001",
@@ -6719,7 +6430,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 344
+      "index": 324
     },
     {
       "uid": "WOS:000900601900001",
@@ -6754,7 +6465,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 343
+      "index": 323
     },
     {
       "uid": "WOS:000933916500006",
@@ -6789,7 +6500,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 342
+      "index": 322
     },
     {
       "uid": "WOS:000891322900001",
@@ -6824,7 +6535,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 341
+      "index": 321
     },
     {
       "uid": "WOS:000855712400001",
@@ -6864,7 +6575,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 340
+      "index": 320
     },
     {
       "uid": "WOS:000795774900001",
@@ -6899,7 +6610,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 339
+      "index": 319
     },
     {
       "uid": "WOS:000764249100001",
@@ -6934,7 +6645,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 338
+      "index": 318
     },
     {
       "uid": "WOS:000768792400003",
@@ -6969,7 +6680,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 337
+      "index": 317
     },
     {
       "uid": "WOS:000681039600094",
@@ -7009,7 +6720,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 336
+      "index": 316
     },
     {
       "uid": "WOS:000672570400003",
@@ -7047,7 +6758,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 335
+      "index": 315
     },
     {
       "uid": "WOS:000687113600001",
@@ -7089,7 +6800,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 334
+      "index": 314
     },
     {
       "uid": "WOS:000681597300001",
@@ -7134,7 +6845,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 333
+      "index": 313
     },
     {
       "uid": "WOS:000717654200001",
@@ -7169,7 +6880,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 332
+      "index": 312
     },
     {
       "uid": "WOS:000704132500007",
@@ -7209,37 +6920,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 331
-    },
-    {
-      "uid": "WOS:000727078700001",
-      "title": "Experimental Investigation of Unsteady Pressure Pulsation in New Type Dishwasher Pump with Special Double-Tongue Volute",
-      "authors": "Yilei Zhu, Jinfeng Zhang, Yalin Li, Ping Huang, <strong>Hui Xu</strong>, Feng Zheng",
-      "journal": "Machines",
-      "year": 2021,
-      "year_group": "2021",
-      "date": "2021-NOV",
-      "volume": "9",
-      "issue": "11",
-      "page": "288",
-      "doi": "10.3390/machines9110288",
-      "url": "https://doi.org/10.3390/machines9110288",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000727078700001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 7,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 330
+      "index": 311
     },
     {
       "uid": "WOS:000710443200001",
@@ -7279,7 +6960,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 329
+      "index": 310
     },
     {
       "uid": "WOS:000655602500007",
@@ -7314,7 +6995,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 328
+      "index": 309
     },
     {
       "uid": "WOS:000636785500007",
@@ -7349,7 +7030,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 327
+      "index": 308
     },
     {
       "uid": "WOS:000636588600001",
@@ -7389,7 +7070,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 326
+      "index": 307
     },
     {
       "uid": "WOS:000626852100001",
@@ -7424,7 +7105,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 325
+      "index": 306
     },
     {
       "uid": "WOS:000608923600003",
@@ -7464,7 +7145,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 324
+      "index": 305
     },
     {
       "uid": "WOS:000582726000009",
@@ -7501,7 +7182,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 323
+      "index": 304
     },
     {
       "uid": "WOS:000605249800006",
@@ -7548,7 +7229,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 322
+      "index": 303
     },
     {
       "uid": "WOS:000657622200014",
@@ -7588,7 +7269,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 321
+      "index": 302
     },
     {
       "uid": "WOS:000638222800004",
@@ -7630,7 +7311,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 320
+      "index": 301
     },
     {
       "uid": "WOS:000649688600001",
@@ -7669,7 +7350,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Nano Energy"
       ],
-      "index": 319
+      "index": 300
     },
     {
       "uid": "WOS:000581684900040",
@@ -7714,7 +7395,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 318
+      "index": 299
     },
     {
       "uid": "WOS:000706435300001",
@@ -7749,7 +7430,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 317
+      "index": 298
     },
     {
       "uid": "WOS:000613637800028",
@@ -7784,7 +7465,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 316
+      "index": 297
     },
     {
       "uid": "WOS:000580404400014",
@@ -7819,7 +7500,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 315
+      "index": 296
     },
     {
       "uid": "WOS:001065074500012",
@@ -7864,7 +7545,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 314
+      "index": 295
     },
     {
       "uid": "WOS:000595156500018",
@@ -7916,7 +7597,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 313
+      "index": 294
     },
     {
       "uid": "WOS:000626629900001",
@@ -7956,7 +7637,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 312
+      "index": 293
     },
     {
       "uid": "WOS:000605533000003",
@@ -8001,7 +7682,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 311
+      "index": 292
     },
     {
       "uid": "WOS:000594859200012",
@@ -8041,7 +7722,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 310
+      "index": 291
     },
     {
       "uid": "WOS:000582725500011",
@@ -8078,7 +7759,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 309
+      "index": 290
     },
     {
       "uid": "WOS:000591345400004",
@@ -8120,7 +7801,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 308
+      "index": 289
     },
     {
       "uid": "WOS:000707126000216",
@@ -8162,7 +7843,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 307
+      "index": 288
     },
     {
       "uid": "WOS:000707126000208",
@@ -8214,7 +7895,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 306
+      "index": 287
     },
     {
       "uid": "WOS:000711394500003",
@@ -8254,7 +7935,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 305
+      "index": 286
     },
     {
       "uid": "WOS:000696169200001",
@@ -8289,7 +7970,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 304
+      "index": 285
     },
     {
       "uid": "WOS:000691785200056",
@@ -8329,7 +8010,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 303
+      "index": 284
     },
     {
       "uid": "WOS:000681089300009",
@@ -8364,7 +8045,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 302
+      "index": 283
     },
     {
       "uid": "WOS:000620361700003",
@@ -8404,7 +8085,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 301
+      "index": 282
     },
     {
       "uid": "WOS:000614726800005",
@@ -8439,37 +8120,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 300
-    },
-    {
-      "uid": "WOS:000634800100016",
-      "title": "A critical introduction to language evolution: Current controversies and future prospects",
-      "authors": "Yong Zhou, <strong>Hui Xu</strong>",
-      "journal": "Folia Linguistica",
-      "year": 2021,
-      "year_group": "2021",
-      "date": "2021-APR",
-      "volume": "55",
-      "issue": "1",
-      "page": "307-312",
-      "doi": "10.1515/flin-2021-2077",
-      "url": "https://doi.org/10.1515/flin-2021-2077",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000634800100016&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 0,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 299
+      "index": 281
     },
     {
       "uid": "WOS:000607727300024",
@@ -8504,7 +8155,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 298
+      "index": 280
     },
     {
       "uid": "WOS:000541924000038",
@@ -8544,7 +8195,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 297
+      "index": 279
     },
     {
       "uid": "WOS:000575557800030",
@@ -8574,7 +8225,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 296
+      "index": 278
     },
     {
       "uid": "WOS:000551969200072",
@@ -8616,7 +8267,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 295
+      "index": 277
     },
     {
       "uid": "WOS:000540732600011",
@@ -8632,7 +8283,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.jechem.2020.01.020",
       "url": "https://doi.org/10.1016/j.jechem.2020.01.020",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000540732600011&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 63,
+      "citations": 64,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -8648,37 +8299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 294
-    },
-    {
-      "uid": "WOS:000572714000008",
-      "title": "Aberrant NSUN2-mediated m5C modification of H19 lncRNA is associated with poor differentiation of hepatocellular carcinoma",
-      "authors": "Zhen Sun, Songlei Xue, Meiying Zhang, <strong>Hui Xu</strong>, Xuming Hu, Shihao Chen, Yangyang Liu, Mingzhou Guo, Hengmi Cui",
-      "journal": "Oncogene",
-      "year": 2020,
-      "year_group": "2020",
-      "date": "2020-NOV 5",
-      "volume": "39",
-      "issue": "45",
-      "page": "6906-6919",
-      "doi": "10.1038/s41388-020-01475-w",
-      "url": "https://doi.org/10.1038/s41388-020-01475-w",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000572714000008&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 243,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 293
+      "index": 276
     },
     {
       "uid": "WOS:000589891400038",
@@ -8713,7 +8334,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 292
+      "index": 275
     },
     {
       "uid": "WOS:000581780400076",
@@ -8748,7 +8369,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 291
+      "index": 274
     },
     {
       "uid": "WOS:000552015900069",
@@ -8790,7 +8411,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 290
+      "index": 273
     },
     {
       "uid": "WOS:000614552900042",
@@ -8820,7 +8441,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 289
+      "index": 272
     },
     {
       "uid": "WOS:000514857400084",
@@ -8855,7 +8476,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 288
+      "index": 271
     },
     {
       "uid": "WOS:000527331600112",
@@ -8887,7 +8508,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 287
+      "index": 270
     },
     {
       "uid": "WOS:000530670200035",
@@ -8921,7 +8542,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Nano Energy"
       ],
-      "index": 286
+      "index": 269
     },
     {
       "uid": "WOS:000520021200122",
@@ -8966,7 +8587,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 285
+      "index": 268
     },
     {
       "uid": "WOS:000520021200087",
@@ -9006,7 +8627,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 284
+      "index": 267
     },
     {
       "uid": "WOS:000526311000036",
@@ -9046,7 +8667,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 283
+      "index": 266
     },
     {
       "uid": "WOS:000555518200021",
@@ -9076,7 +8697,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 282
+      "index": 265
     },
     {
       "uid": "WOS:000532683200019",
@@ -9119,7 +8740,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 281
+      "index": 264
     },
     {
       "uid": "WOS:000509432200018",
@@ -9159,7 +8780,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 280
+      "index": 263
     },
     {
       "uid": "WOS:000502046200022",
@@ -9199,7 +8820,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 279
+      "index": 262
     },
     {
       "uid": "WOS:000494815600141",
@@ -9236,7 +8857,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 278
+      "index": 261
     },
     {
       "uid": "WOS:000535839500010",
@@ -9276,7 +8897,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 277
+      "index": 260
     },
     {
       "uid": "WOS:000511447700002",
@@ -9316,7 +8937,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 276
+      "index": 259
     },
     {
       "uid": "WOS:000513861400010",
@@ -9356,7 +8977,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 275
+      "index": 258
     },
     {
       "uid": "WOS:000508718500001",
@@ -9396,7 +9017,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 274
+      "index": 257
     },
     {
       "uid": "WOS:000508742700101",
@@ -9431,7 +9052,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 273
+      "index": 256
     },
     {
       "uid": "WOS:000504130200058",
@@ -9476,7 +9097,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 272
+      "index": 255
     },
     {
       "uid": "WOS:000503381200082",
@@ -9519,7 +9140,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 271
+      "index": 254
     },
     {
       "uid": "WOS:000517270500022",
@@ -9564,7 +9185,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 270
+      "index": 253
     },
     {
       "uid": "WOS:000514749500023",
@@ -9604,7 +9225,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 269
+      "index": 252
     },
     {
       "uid": "WOS:000587670300001",
@@ -9641,47 +9262,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 268
-    },
-    {
-      "uid": "WOS:000561644200020",
-      "title": "Enhanced visible-light-driven photocatalytic hydrogen evolution and NO photo-oxidation capacity of ZnO/g-C3N4 with N dopant",
-      "authors": "Xuecheng Liu, Lin Liu, Zurun Yao, Zhehan Yang, <strong>Hui Xu</strong>",
-      "journal": "Colloids and Surfaces A-Physicochemical and Engineering Aspects",
-      "year": 2020,
-      "year_group": "2020",
-      "date": "2020-AUG 20",
-      "volume": "599",
-      "issue": "",
-      "page": "124869",
-      "doi": "10.1016/j.colsurfa.2020.124869",
-      "url": "https://doi.org/10.1016/j.colsurfa.2020.124869",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000561644200020&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 41,
-      "is_first_author": false,
-      "is_corr_author": true,
-      "is_first_or_corr": true,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        },
-        {
-          "id": "c3n4_2d",
-          "name_cn": "碳氮材料与二维半导体",
-          "name_en": "Carbon Nitride & 2D Materials"
-        },
-        {
-          "id": "energy",
-          "name_cn": "太阳能转化与绿氢",
-          "name_en": "Solar Energy & Hydrogen"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 267
+      "index": 251
     },
     {
       "uid": "WOS:000544626300006",
@@ -9716,7 +9297,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 266
+      "index": 250
     },
     {
       "uid": "WOS:000522517700001",
@@ -9756,7 +9337,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 265
+      "index": 249
     },
     {
       "uid": "WOS:000658740900009",
@@ -9789,7 +9370,7 @@ window.XH_PUBLICATIONS_DATA = {
         "Selected",
         "代表作"
       ],
-      "index": 264
+      "index": 248
     },
     {
       "uid": "WOS:000534090000017",
@@ -9819,7 +9400,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 263
+      "index": 247
     },
     {
       "uid": "WOS:000521653900017",
@@ -9864,42 +9445,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 262
-    },
-    {
-      "uid": "WOS:000484789100070",
-      "title": "Effect of Acid Leaching on Silicon Nanoparticles and Their Electrochemical Performance in Lithium-Ion Batteries",
-      "authors": "Rui Sun, <strong>Hui Xu</strong>, Shuijin Hang, Yang Yang, Weili Li, Liuqing Yang, Gang Yang",
-      "journal": "Journal of Nanoscience and Nanotechnology",
-      "year": 2020,
-      "year_group": "2020",
-      "date": "2020-APR",
-      "volume": "20",
-      "issue": "4",
-      "page": "2543-2549",
-      "doi": "10.1166/jnn.2020.17378",
-      "url": "https://doi.org/10.1166/jnn.2020.17378",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000484789100070&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 1,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "electrocat",
-          "name_cn": "电催化",
-          "name_en": "Electrocatalysis"
-        },
-        {
-          "id": "battery",
-          "name_cn": "电池与储能",
-          "name_en": "Batteries & Energy Storage"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 261
+      "index": 246
     },
     {
       "uid": "WOS:000510526000014",
@@ -9942,7 +9488,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 260
+      "index": 245
     },
     {
       "uid": "WOS:000485039800049",
@@ -9972,7 +9518,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 259
+      "index": 244
     },
     {
       "uid": "WOS:000483341100043",
@@ -10007,7 +9553,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 258
+      "index": 243
     },
     {
       "uid": "WOS:000472709100014",
@@ -10052,7 +9598,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 257
+      "index": 242
     },
     {
       "uid": "WOS:000492801600039",
@@ -10096,7 +9642,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Nano"
       ],
-      "index": 256
+      "index": 241
     },
     {
       "uid": "WOS:000475764300016",
@@ -10126,7 +9672,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 255
+      "index": 240
     },
     {
       "uid": "WOS:000483451200068",
@@ -10173,7 +9719,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 254
+      "index": 239
     },
     {
       "uid": "WOS:000483451200072",
@@ -10221,7 +9767,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 253
+      "index": 238
     },
     {
       "uid": "WOS:000487657000005",
@@ -10256,7 +9802,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 252
+      "index": 237
     },
     {
       "uid": "WOS:000486177700070",
@@ -10296,7 +9842,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 251
+      "index": 236
     },
     {
       "uid": "WOS:000501653500014",
@@ -10336,37 +9882,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 250
-    },
-    {
-      "uid": "WOS:000506410000010",
-      "title": "Depletion of TRDMT1 affects 5-methylcytosine modification of mRNA and inhibits HEK293 cell proliferation and migration",
-      "authors": "Songlei Xue, <strong>Hui Xu</strong>, Zhen Sun, Hui Shen, Shihao Chen, Juan Ouyang, Qiqi Zhou, Xuming Hu, Hengmi Cui",
-      "journal": "Biochemical and Biophysical Research Communications",
-      "year": 2019,
-      "year_group": "2019",
-      "date": "2019-NOV 26",
-      "volume": "520",
-      "issue": "1",
-      "page": "60-66",
-      "doi": "10.1016/j.bbrc.2019.09.098",
-      "url": "https://doi.org/10.1016/j.bbrc.2019.09.098",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000506410000010&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 76,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 249
+      "index": 235
     },
     {
       "uid": "WOS:000491301300033",
@@ -10406,42 +9922,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 248
-    },
-    {
-      "uid": "WOS:000476961800011",
-      "title": "In-situ solid-state synthesis and regulation of Ag2O/Ag2CO3 heterojunctions with promoted visible-light driven photocatalytic decomposition for organic pollutant",
-      "authors": "Jindou Hu, <strong>Hui Xu</strong>, Shiqiang Wang, Wei Jia, Yali Cao",
-      "journal": "Separation and Purification Technology",
-      "year": 2019,
-      "year_group": "2019",
-      "date": "2019-NOV 1",
-      "volume": "226",
-      "issue": "",
-      "page": "95-108",
-      "doi": "10.1016/j.seppur.2019.05.080",
-      "url": "https://doi.org/10.1016/j.seppur.2019.05.080",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000476961800011&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 27,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        },
-        {
-          "id": "env",
-          "name_cn": "环境催化",
-          "name_en": "Environmental Catalysis"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 247
+      "index": 234
     },
     {
       "uid": "WOS:000472455800012",
@@ -10481,7 +9962,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 246
+      "index": 233
     },
     {
       "uid": "WOS:000467661700047",
@@ -10523,7 +10004,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 245
+      "index": 232
     },
     {
       "uid": "WOS:000464744300013",
@@ -10563,7 +10044,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 244
+      "index": 231
     },
     {
       "uid": "WOS:000460687400012",
@@ -10600,7 +10081,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 243
+      "index": 230
     },
     {
       "uid": "WOS:000460964000156",
@@ -10642,7 +10123,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 242
+      "index": 229
     },
     {
       "uid": "WOS:000463290700004",
@@ -10681,7 +10162,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Small"
       ],
-      "index": 241
+      "index": 228
     },
     {
       "uid": "WOS:000463824300009",
@@ -10713,7 +10194,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 240
+      "index": 227
     },
     {
       "uid": "WOS:000456637900013",
@@ -10748,7 +10229,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 239
+      "index": 226
     },
     {
       "uid": "WOS:000454617200085",
@@ -10783,7 +10264,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 238
+      "index": 225
     },
     {
       "uid": "WOS:000454617200108",
@@ -10818,37 +10299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 237
-    },
-    {
-      "uid": "WOS:000463972700007",
-      "title": "Effects of NSUN2 deficiency on the mRNA 5-methylcytosine modification and gene expression profile in HEK293 cells",
-      "authors": "Zhen Sun, Songlei Xue, <strong>Hui Xu</strong>, Xuming Hu, Shihao Chen, Zhe Yang, Yu Yang, Juan Ouyang, Hengmi Cui",
-      "journal": "Epigenomics",
-      "year": 2019,
-      "year_group": "2019",
-      "date": "2019-MAR",
-      "volume": "11",
-      "issue": "4",
-      "page": "439-453",
-      "doi": "10.2217/epi-2018-0169",
-      "url": "https://doi.org/10.2217/epi-2018-0169",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000463972700007&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 40,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 236
+      "index": 224
     },
     {
       "uid": "WOS:000461415700008",
@@ -10878,7 +10329,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 235
+      "index": 223
     },
     {
       "uid": "WOS:000473201200013",
@@ -10923,7 +10374,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 234
+      "index": 222
     },
     {
       "uid": "WOS:000472566400045",
@@ -10955,7 +10406,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 233
+      "index": 221
     },
     {
       "uid": "WOS:000461758800054",
@@ -10985,7 +10436,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 232
+      "index": 220
     },
     {
       "uid": "WOS:000472193200018",
@@ -11020,7 +10471,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 231
+      "index": 219
     },
     {
       "uid": "WOS:000469400200007",
@@ -11055,7 +10506,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 230
+      "index": 218
     },
     {
       "uid": "WOS:000463126200009",
@@ -11098,7 +10549,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 229
+      "index": 217
     },
     {
       "uid": "WOS:000468903200048",
@@ -11133,7 +10584,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 228
+      "index": 216
     },
     {
       "uid": "WOS:000476684900033",
@@ -11163,7 +10614,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 227
+      "index": 215
     },
     {
       "uid": "WOS:000462761700056",
@@ -11198,7 +10649,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 226
+      "index": 214
     },
     {
       "uid": "WOS:000447744200066",
@@ -11228,7 +10679,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 225
+      "index": 213
     },
     {
       "uid": "WOS:000449176700001",
@@ -11258,7 +10709,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 224
+      "index": 212
     },
     {
       "uid": "WOS:000492801100005",
@@ -11298,7 +10749,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 223
+      "index": 211
     },
     {
       "uid": "WOS:000449132900032",
@@ -11328,7 +10779,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 222
+      "index": 210
     },
     {
       "uid": "WOS:000458086100042",
@@ -11363,7 +10814,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 221
+      "index": 209
     },
     {
       "uid": "WOS:000451023500008",
@@ -11398,7 +10849,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 220
+      "index": 208
     },
     {
       "uid": "WOS:000451023500020",
@@ -11438,7 +10889,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 219
+      "index": 207
     },
     {
       "uid": "WOS:000458828000034",
@@ -11483,7 +10934,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 218
+      "index": 206
     },
     {
       "uid": "WOS:000448181000050",
@@ -11520,7 +10971,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 217
+      "index": 205
     },
     {
       "uid": "WOS:000452842500009",
@@ -11565,7 +11016,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 216
+      "index": 204
     },
     {
       "uid": "WOS:000451732100010",
@@ -11607,7 +11058,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 215
+      "index": 203
     },
     {
       "uid": "WOS:000449444000047",
@@ -11655,7 +11106,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 214
+      "index": 202
     },
     {
       "uid": "WOS:000494056200049",
@@ -11690,7 +11141,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 213
+      "index": 201
     },
     {
       "uid": "WOS:000506722300015",
@@ -11725,7 +11176,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 212
+      "index": 200
     },
     {
       "uid": "WOS:000491431300017",
@@ -11755,7 +11206,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 211
+      "index": 199
     },
     {
       "uid": "WOS:000496275400005",
@@ -11785,7 +11236,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 210
+      "index": 198
     },
     {
       "uid": "WOS:000481578000016",
@@ -11827,7 +11278,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 209
+      "index": 197
     },
     {
       "uid": "WOS:000467387200137",
@@ -11869,37 +11320,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 208
-    },
-    {
-      "uid": "WOS:000462639100061",
-      "title": "Expression profiles of long noncoding RNAs associated with the NSUN2 gene in HepG2 cells",
-      "authors": "Zhen Sun, Shonglei Xue, <strong>Hui Xu</strong>, Xuming Hu, Shihao Chen, Zhe Yang, Yu Yang, Juan Ouyang, Hengmi Cui",
-      "journal": "Molecular Medicine Reports",
-      "year": 2019,
-      "year_group": "2019",
-      "date": "2019-APR",
-      "volume": "19",
-      "issue": "4",
-      "page": "2999-3008",
-      "doi": "10.3892/mmr.2019.9984",
-      "url": "https://doi.org/10.3892/mmr.2019.9984",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000462639100061&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 9,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 207
+      "index": 196
     },
     {
       "uid": "WOS:000465486100035",
@@ -11929,7 +11350,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 206
+      "index": 195
     },
     {
       "uid": "WOS:000458710300031",
@@ -11969,7 +11390,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 205
+      "index": 194
     },
     {
       "uid": "WOS:000453616800035",
@@ -12006,7 +11427,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 204
+      "index": 193
     },
     {
       "uid": "WOS:000453616800016",
@@ -12043,7 +11464,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 203
+      "index": 192
     },
     {
       "uid": "WOS:000455544800012",
@@ -12078,7 +11499,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 202
+      "index": 191
     },
     {
       "uid": "WOS:000436459800015",
@@ -12113,7 +11534,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 201
+      "index": 190
     },
     {
       "uid": "WOS:000445439900043",
@@ -12148,7 +11569,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 200
+      "index": 189
     },
     {
       "uid": "WOS:000443924100095",
@@ -12183,7 +11604,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 199
+      "index": 188
     },
     {
       "uid": "WOS:000440127000009",
@@ -12218,7 +11639,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 198
+      "index": 187
     },
     {
       "uid": "WOS:000454842000040",
@@ -12258,7 +11679,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 197
+      "index": 186
     },
     {
       "uid": "WOS:000449941800004",
@@ -12298,7 +11719,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 196
+      "index": 185
     },
     {
       "uid": "WOS:000444600300105",
@@ -12338,7 +11759,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 195
+      "index": 184
     },
     {
       "uid": "WOS:000441872300134",
@@ -12383,7 +11804,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 194
+      "index": 183
     },
     {
       "uid": "WOS:000453914100013",
@@ -12423,7 +11844,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 193
+      "index": 182
     },
     {
       "uid": "WOS:000430690200007",
@@ -12458,7 +11879,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 192
+      "index": 181
     },
     {
       "uid": "WOS:000426298900041",
@@ -12488,42 +11909,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 191
-    },
-    {
-      "uid": "WOS:000431624300008",
-      "title": "Carbon Nanorod-MoS2 Core-Sheath Heterostructure and Its Electrochemical Properties over Various Electrochemical Windows",
-      "authors": "Manman Wu, Cong Liu, <strong>Hui Xu</strong>, Jiandong Shen, Yang Yang, Gang Yang",
-      "journal": "Chemelectrochem",
-      "year": 2018,
-      "year_group": "2018",
-      "date": "2018-MAY",
-      "volume": "5",
-      "issue": "9",
-      "page": "1288-1296",
-      "doi": "10.1002/celc.201800096",
-      "url": "https://doi.org/10.1002/celc.201800096",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000431624300008&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 8,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "electrocat",
-          "name_cn": "电催化",
-          "name_en": "Electrocatalysis"
-        },
-        {
-          "id": "battery",
-          "name_cn": "电池与储能",
-          "name_en": "Batteries & Energy Storage"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 190
+      "index": 180
     },
     {
       "uid": "WOS:000425549300021",
@@ -12563,7 +11949,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 189
+      "index": 179
     },
     {
       "uid": "WOS:000430700500031",
@@ -12605,7 +11991,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 188
+      "index": 178
     },
     {
       "uid": "WOS:000423643800026",
@@ -12635,37 +12021,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 187
-    },
-    {
-      "uid": "WOS:000425289200008",
-      "title": "Gene expression profile and long non-coding RNA analysis, using RNA-Seq, in chicken embryonic fibroblast cells infected by avian leukosis virus J",
-      "authors": "Xuming Hu, Shihao Chen, Chongxin Jia, Songlei Xue, Chunfeng Dou, Zhenqing Dai, <strong>Hui Xu</strong>, Zhen Sun, Tuoyu Geng, Hengmi Cui",
-      "journal": "Archives of Virology",
-      "year": 2018,
-      "year_group": "2018",
-      "date": "2018-MAR",
-      "volume": "163",
-      "issue": "3",
-      "page": "639-647",
-      "doi": "10.1007/s00705-017-3659-8",
-      "url": "https://doi.org/10.1007/s00705-017-3659-8",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000425289200008&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 17,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 186
+      "index": 177
     },
     {
       "uid": "WOS:000424719300005",
@@ -12707,7 +12063,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 185
+      "index": 176
     },
     {
       "uid": "WOS:000424719300016",
@@ -12745,37 +12101,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 184
-    },
-    {
-      "uid": "WOS:000430762200046",
-      "title": "A construction of Ag-modified raspberry-like AgCl/Ag2WO4 with excellent visible-light photocatalytic property and stability",
-      "authors": "<strong>Hui Xu</strong>, Yali Cao, Jing Xie, Jindou Hu, Yizhao Li, Dianzeng Jia",
-      "journal": "Materials Research Bulletin",
-      "year": 2018,
-      "year_group": "2018",
-      "date": "2018-JUN",
-      "volume": "102",
-      "issue": "",
-      "page": "342-352",
-      "doi": "10.1016/j.materresbull.2018.02.047",
-      "url": "https://doi.org/10.1016/j.materresbull.2018.02.047",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000430762200046&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 49,
-      "is_first_author": true,
-      "is_corr_author": false,
-      "is_first_or_corr": true,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 183
+      "index": 175
     },
     {
       "uid": "WOS:000437667800009",
@@ -12820,7 +12146,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Adv. Energy Mater."
       ],
-      "index": 182
+      "index": 174
     },
     {
       "uid": "WOS:000432795500090",
@@ -12860,7 +12186,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 181
+      "index": 173
     },
     {
       "uid": "WOS:000439009400005",
@@ -12905,7 +12231,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 180
+      "index": 172
     },
     {
       "uid": "WOS:000493332100003",
@@ -12940,7 +12266,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 179
+      "index": 171
     },
     {
       "uid": "WOS:000435588600086",
@@ -12970,7 +12296,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 178
+      "index": 170
     },
     {
       "uid": "WOS:000419675700010",
@@ -13010,7 +12336,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 177
+      "index": 169
     },
     {
       "uid": "WOS:000423483200015",
@@ -13050,7 +12376,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 176
+      "index": 168
     },
     {
       "uid": "WOS:000417068300060",
@@ -13090,7 +12416,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 175
+      "index": 167
     },
     {
       "uid": "WOS:000419831600049",
@@ -13125,7 +12451,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 174
+      "index": 166
     },
     {
       "uid": "WOS:000423968600045",
@@ -13155,7 +12481,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 173
+      "index": 165
     },
     {
       "uid": "WOS:000468045100157",
@@ -13190,37 +12516,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 172
-    },
-    {
-      "uid": "WOS:000442616800052",
-      "title": "Facile hydrothermal synthesis of ternary Ni-Co-Se/carbon nanotube nanocomposites as advanced electrodes for lithium storage",
-      "authors": "Jingguo Ding, <strong>Hui Xu</strong>, Xiaobo Chen",
-      "journal": "RSC Advances",
-      "year": 2018,
-      "year_group": "2018",
-      "date": "2018-JAN",
-      "volume": "8",
-      "issue": "50",
-      "page": "28710-28715",
-      "doi": "10.1039/c8ra05142a",
-      "url": "https://doi.org/10.1039/c8ra05142a",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000442616800052&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 18,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "battery",
-          "name_cn": "电池与储能",
-          "name_en": "Batteries & Energy Storage"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 171
+      "index": 164
     },
     {
       "uid": "WOS:000422862800005",
@@ -13255,7 +12551,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 170
+      "index": 163
     },
     {
       "uid": "WOS:000412957200037",
@@ -13302,7 +12598,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 169
+      "index": 162
     },
     {
       "uid": "WOS:000451862900144",
@@ -13332,7 +12628,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 168
+      "index": 161
     },
     {
       "uid": "WOS:000418729500062",
@@ -13367,7 +12663,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 167
+      "index": 160
     },
     {
       "uid": "WOS:000454751200008",
@@ -13407,7 +12703,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 166
+      "index": 159
     },
     {
       "uid": "WOS:000453488900064",
@@ -13447,7 +12743,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 165
+      "index": 158
     },
     {
       "uid": "WOS:000452114200021",
@@ -13482,37 +12778,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 164
-    },
-    {
-      "uid": "WOS:000427808900055",
-      "title": "The formation of visible light-driven Ag/Ag2O photocatalyst with excellent property of photocatalytic activity and photocorrosion inhibition",
-      "authors": "<strong>Hui Xu</strong>, Jing Xie, Wei Jia, Guangming Wu, Yali Cao",
-      "journal": "Journal of Colloid and Interface Science",
-      "year": 2018,
-      "year_group": "2018",
-      "date": "2018-APR 15",
-      "volume": "516",
-      "issue": "",
-      "page": "511-521",
-      "doi": "10.1016/j.jcis.2018.01.071",
-      "url": "https://doi.org/10.1016/j.jcis.2018.01.071",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000427808900055&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 99,
-      "is_first_author": true,
-      "is_corr_author": false,
-      "is_first_or_corr": true,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 163
+      "index": 157
     },
     {
       "uid": "WOS:000429285800078",
@@ -13552,7 +12818,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 162
+      "index": 156
     },
     {
       "uid": "WOS:000430989300022",
@@ -13594,7 +12860,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 161
+      "index": 155
     },
     {
       "uid": "WOS:000428290700012",
@@ -13629,7 +12895,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 160
+      "index": 154
     },
     {
       "uid": "WOS:000409410000010",
@@ -13674,7 +12940,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Adv. Energy Mater."
       ],
-      "index": 159
+      "index": 153
     },
     {
       "uid": "WOS:000411998800004",
@@ -13704,7 +12970,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 158
+      "index": 152
     },
     {
       "uid": "WOS:000408697300017",
@@ -13739,7 +13005,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 157
+      "index": 151
     },
     {
       "uid": "WOS:000406565200012",
@@ -13779,37 +13045,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 156
-    },
-    {
-      "uid": "WOS:000404310800035",
-      "title": "Green solid-state chemical synthesis and excellent xylene-detecting behaviors of Y-doped α-MoO3 nanoarrays",
-      "authors": "Haiyu Qin, Jing Xie, <strong>Hui Xu</strong>, Yizhao Li, Yali Cao",
-      "journal": "Materials Research Bulletin",
-      "year": 2017,
-      "year_group": "2017",
-      "date": "2017-SEP",
-      "volume": "93",
-      "issue": "",
-      "page": "256-263",
-      "doi": "10.1016/j.materresbull.2017.05.018",
-      "url": "https://doi.org/10.1016/j.materresbull.2017.05.018",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000404310800035&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 40,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 155
+      "index": 150
     },
     {
       "uid": "WOS:000427008300015",
@@ -13839,7 +13075,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 154
+      "index": 149
     },
     {
       "uid": "WOS:000412378500080",
@@ -13874,7 +13110,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 153
+      "index": 148
     },
     {
       "uid": "WOS:000413145500007",
@@ -13914,7 +13150,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 152
+      "index": 147
     },
     {
       "uid": "WOS:000395496900006",
@@ -13949,7 +13185,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 151
+      "index": 146
     },
     {
       "uid": "WOS:000402913400013",
@@ -13989,7 +13225,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 150
+      "index": 145
     },
     {
       "uid": "WOS:000399510900025",
@@ -14019,41 +13255,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 149
-    },
-    {
-      "uid": "WOS:000395726500083",
-      "title": "Nature of Catalytically Active Sites in the Supported WO3/ZrO2 Solid Acid System: A Current Perspective",
-      "authors": "Wu Zhou, Nikolaos Soultanidis, <strong>Hui Xu</strong>, Michael S. Wong, Matthew Neurock, Christopher J. Kiely, Israel E. Wachs",
-      "journal": "ACS Catalysis",
-      "year": 2017,
-      "year_group": "2017",
-      "date": "2017-MAR",
-      "volume": "7",
-      "issue": "3",
-      "page": "2181-2198",
-      "doi": "10.1021/acscatal.6b03697",
-      "url": "https://doi.org/10.1021/acscatal.6b03697",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000395726500083&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 105,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": true,
-      "is_esi": false,
-      "badges": [
-        "Selected",
-        "代表作",
-        "ACS Catal."
-      ],
-      "index": 148
+      "index": 144
     },
     {
       "uid": "WOS:000388052100012",
@@ -14095,7 +13297,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 147
+      "index": 143
     },
     {
       "uid": "WOS:000396946800043",
@@ -14137,7 +13339,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 146
+      "index": 142
     },
     {
       "uid": "WOS:000402972900014",
@@ -14181,7 +13383,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AFM"
       ],
-      "index": 145
+      "index": 141
     },
     {
       "uid": "WOS:000403339900021",
@@ -14216,7 +13418,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 144
+      "index": 140
     },
     {
       "uid": "WOS:000401201400064",
@@ -14256,7 +13458,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 143
+      "index": 139
     },
     {
       "uid": "WOS:000418378100042",
@@ -14291,7 +13493,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 142
+      "index": 138
     },
     {
       "uid": "WOS:000407442000066",
@@ -14326,7 +13528,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 141
+      "index": 137
     },
     {
       "uid": "WOS:000406104300064",
@@ -14361,7 +13563,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 140
+      "index": 136
     },
     {
       "uid": "WOS:000403668900038",
@@ -14396,7 +13598,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 139
+      "index": 135
     },
     {
       "uid": "WOS:000401525700072",
@@ -14426,37 +13628,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 138
-    },
-    {
-      "uid": "WOS:000395862400031",
-      "title": "Preparation and Properties of Hydrogels Based on PEGylated Lignosulfonate Amine",
-      "authors": "Xiaoxu Teng, <strong>Hui Xu</strong>, Wenjia Song, Jianwei Shi, Junna Xin, William C. Hiscox, Jinwen Zhang",
-      "journal": "ACS Omega",
-      "year": 2017,
-      "year_group": "2017",
-      "date": "2017-JAN",
-      "volume": "2",
-      "issue": "1",
-      "page": "251-259",
-      "doi": "10.1021/acsomega.6b00296",
-      "url": "https://doi.org/10.1021/acsomega.6b00296",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000395862400031&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 76,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "biomass",
-          "name_cn": "生物质转化与有机合成",
-          "name_en": "Biomass & Organic Synthesis"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 137
+      "index": 134
     },
     {
       "uid": "WOS:000412606000075",
@@ -14486,7 +13658,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 136
+      "index": 133
     },
     {
       "uid": "WOS:000407983000017",
@@ -14533,7 +13705,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 135
+      "index": 132
     },
     {
       "uid": "WOS:000418003100014",
@@ -14563,7 +13735,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 134
+      "index": 131
     },
     {
       "uid": "WOS:000407781200015",
@@ -14597,7 +13769,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AFM"
       ],
-      "index": 133
+      "index": 130
     },
     {
       "uid": "WOS:000401677300020",
@@ -14627,37 +13799,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 132
-    },
-    {
-      "uid": "WOS:000393267700094",
-      "title": "Solid-state chemical synthesis and xylene-sensing properties of α-MoO3 arrays assembled by nanoplates",
-      "authors": "Haiyu Qin, Yali Cao, Jing Xie, <strong>Hui Xu</strong>, Dianzeng Jia",
-      "journal": "Sensors and Actuators B-Chemical",
-      "year": 2017,
-      "year_group": "2017",
-      "date": "2017-APR",
-      "volume": "242",
-      "issue": "",
-      "page": "769-776",
-      "doi": "10.1016/j.snb.2016.11.081",
-      "url": "https://doi.org/10.1016/j.snb.2016.11.081",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000393267700094&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 56,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 131
+      "index": 129
     },
     {
       "uid": "WOS:000384910500017",
@@ -14702,7 +13844,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Nano Energy"
       ],
-      "index": 130
+      "index": 128
     },
     {
       "uid": "WOS:000388318600013",
@@ -14737,7 +13879,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 129
+      "index": 127
     },
     {
       "uid": "WOS:000380803600001",
@@ -14772,7 +13914,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 128
+      "index": 126
     },
     {
       "uid": "WOS:000395427600014",
@@ -14812,7 +13954,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 127
+      "index": 125
     },
     {
       "uid": "WOS:000371916800011",
@@ -14847,7 +13989,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 126
+      "index": 124
     },
     {
       "uid": "WOS:000372573000006",
@@ -14887,7 +14029,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 125
+      "index": 123
     },
     {
       "uid": "WOS:000366944300008",
@@ -14922,7 +14064,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 124
+      "index": 122
     },
     {
       "uid": "WOS:000373224200006",
@@ -14962,7 +14104,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 123
+      "index": 121
     },
     {
       "uid": "WOS:000373163100018",
@@ -15002,7 +14144,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 122
+      "index": 120
     },
     {
       "uid": "WOS:000371371600018",
@@ -15037,7 +14179,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 121
+      "index": 119
     },
     {
       "uid": "WOS:000371939500017",
@@ -15085,7 +14227,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 120
+      "index": 118
     },
     {
       "uid": "WOS:000379942400005",
@@ -15120,7 +14262,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 119
+      "index": 117
     },
     {
       "uid": "WOS:000366941900014",
@@ -15155,7 +14297,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 118
+      "index": 116
     },
     {
       "uid": "WOS:000366943200040",
@@ -15200,7 +14342,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 117
+      "index": 115
     },
     {
       "uid": "WOS:000382189800006",
@@ -15240,7 +14382,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 116
+      "index": 114
     },
     {
       "uid": "WOS:000389708700089",
@@ -15280,7 +14422,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 115
+      "index": 113
     },
     {
       "uid": "WOS:000382539600106",
@@ -15315,7 +14457,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 114
+      "index": 112
     },
     {
       "uid": "WOS:000375270600075",
@@ -15350,7 +14492,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 113
+      "index": 111
     },
     {
       "uid": "WOS:000369515500006",
@@ -15385,7 +14527,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 112
+      "index": 110
     },
     {
       "uid": "WOS:000369508800024",
@@ -15420,7 +14562,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 111
+      "index": 109
     },
     {
       "uid": "WOS:000373993600055",
@@ -15455,7 +14597,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 110
+      "index": 108
     },
     {
       "uid": "WOS:000372425600037",
@@ -15490,7 +14632,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 109
+      "index": 107
     },
     {
       "uid": "WOS:000365367000049",
@@ -15525,7 +14667,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 108
+      "index": 106
     },
     {
       "uid": "WOS:000386746100015",
@@ -15565,7 +14707,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 107
+      "index": 105
     },
     {
       "uid": "WOS:000384033100045",
@@ -15605,7 +14747,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 106
+      "index": 104
     },
     {
       "uid": "WOS:000364256000024",
@@ -15653,7 +14795,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 105
+      "index": 103
     },
     {
       "uid": "WOS:000382343500002",
@@ -15690,7 +14832,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 104
+      "index": 102
     },
     {
       "uid": "WOS:000359873700077",
@@ -15725,7 +14867,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 103
+      "index": 101
     },
     {
       "uid": "WOS:000361774100100",
@@ -15765,7 +14907,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 102
+      "index": 100
     },
     {
       "uid": "WOS:000353097900015",
@@ -15795,7 +14937,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 101
+      "index": 99
     },
     {
       "uid": "WOS:000368536100007",
@@ -15825,7 +14967,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 100
+      "index": 98
     },
     {
       "uid": "WOS:000350145700023",
@@ -15870,7 +15012,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 99
+      "index": 97
     },
     {
       "uid": "WOS:000351126300009",
@@ -15910,7 +15052,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 98
+      "index": 96
     },
     {
       "uid": "WOS:000352747200007",
@@ -15952,7 +15094,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 97
+      "index": 95
     },
     {
       "uid": "WOS:000353851900011",
@@ -15989,7 +15131,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 96
+      "index": 94
     },
     {
       "uid": "WOS:000358129400023",
@@ -16031,7 +15173,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 95
+      "index": 93
     },
     {
       "uid": "WOS:000358786400035",
@@ -16066,7 +15208,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 94
+      "index": 92
     },
     {
       "uid": "WOS:000365952200040",
@@ -16106,7 +15248,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 93
+      "index": 91
     },
     {
       "uid": "WOS:000364907300040",
@@ -16141,7 +15283,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 92
+      "index": 90
     },
     {
       "uid": "WOS:000363417900035",
@@ -16157,7 +15299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1039/c5ra15417k",
       "url": "https://doi.org/10.1039/c5ra15417k",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000363417900035&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 50,
+      "citations": 51,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -16176,7 +15318,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 91
+      "index": 89
     },
     {
       "uid": "WOS:000360445500040",
@@ -16211,7 +15353,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 90
+      "index": 88
     },
     {
       "uid": "WOS:000357805500085",
@@ -16246,7 +15388,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 89
+      "index": 87
     },
     {
       "uid": "WOS:000354445900020",
@@ -16281,7 +15423,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 88
+      "index": 86
     },
     {
       "uid": "WOS:000351494800081",
@@ -16316,7 +15458,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 87
+      "index": 85
     },
     {
       "uid": "WOS:000356862900024",
@@ -16351,7 +15493,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 86
+      "index": 84
     },
     {
       "uid": "WOS:000357106400066",
@@ -16381,7 +15523,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 85
+      "index": 83
     },
     {
       "uid": "WOS:000352271900034",
@@ -16411,7 +15553,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 84
+      "index": 82
     },
     {
       "uid": "WOS:000349403100018",
@@ -16446,7 +15588,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 83
+      "index": 81
     },
     {
       "uid": "WOS:000345183700017",
@@ -16481,7 +15623,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 82
+      "index": 80
     },
     {
       "uid": "WOS:000366880400002",
@@ -16521,7 +15663,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 81
+      "index": 79
     },
     {
       "uid": "WOS:000345749500054",
@@ -16551,7 +15693,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 80
+      "index": 78
     },
     {
       "uid": "WOS:000354028700010",
@@ -16586,7 +15728,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 79
+      "index": 77
     },
     {
       "uid": "WOS:000350930300016",
@@ -16626,7 +15768,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 78
+      "index": 76
     },
     {
       "uid": "WOS:000340689000001",
@@ -16661,7 +15803,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 77
+      "index": 75
     },
     {
       "uid": "WOS:000335873900044",
@@ -16696,7 +15838,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 76
+      "index": 74
     },
     {
       "uid": "WOS:000340328600020",
@@ -16736,7 +15878,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 75
+      "index": 73
     },
     {
       "uid": "WOS:000333795100008",
@@ -16773,7 +15915,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 74
+      "index": 72
     },
     {
       "uid": "WOS:000335201800051",
@@ -16818,7 +15960,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 73
+      "index": 71
     },
     {
       "uid": "WOS:000325234500111",
@@ -16858,7 +16000,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 72
+      "index": 70
     },
     {
       "uid": "WOS:000327493400086",
@@ -16893,7 +16035,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 71
+      "index": 69
     },
     {
       "uid": "WOS:000342079200026",
@@ -16930,7 +16072,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 70
+      "index": 68
     },
     {
       "uid": "WOS:000350868800004",
@@ -16965,7 +16107,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 69
+      "index": 67
     },
     {
       "uid": "WOS:000341287500042",
@@ -17005,7 +16147,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 68
+      "index": 66
     },
     {
       "uid": "WOS:000342757600026",
@@ -17040,7 +16182,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 67
+      "index": 65
     },
     {
       "uid": "WOS:000333101600022",
@@ -17087,7 +16229,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 66
+      "index": 64
     },
     {
       "uid": "WOS:000331247500016",
@@ -17124,7 +16266,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 65
+      "index": 63
     },
     {
       "uid": "WOS:000332470000042",
@@ -17159,7 +16301,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 64
+      "index": 62
     },
     {
       "uid": "WOS:000330800700031",
@@ -17189,7 +16331,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 63
+      "index": 61
     },
     {
       "uid": "WOS:000333205200066",
@@ -17224,7 +16366,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 62
+      "index": 60
     },
     {
       "uid": "WOS:000327547000012",
@@ -17259,7 +16401,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 61
+      "index": 59
     },
     {
       "uid": "WOS:000330041400025",
@@ -17299,7 +16441,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 60
+      "index": 58
     },
     {
       "uid": "WOS:000345507300062",
@@ -17329,7 +16471,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 59
+      "index": 57
     },
     {
       "uid": "WOS:000330974800005",
@@ -17364,7 +16506,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 58
+      "index": 56
     },
     {
       "uid": "WOS:000345469700075",
@@ -17399,7 +16541,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 57
+      "index": 55
     },
     {
       "uid": "WOS:000337876000090",
@@ -17434,7 +16576,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 56
+      "index": 54
     },
     {
       "uid": "WOS:000337553800016",
@@ -17479,7 +16621,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 55
+      "index": 53
     },
     {
       "uid": "WOS:000337015200045",
@@ -17514,7 +16656,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 54
+      "index": 52
     },
     {
       "uid": "WOS:000340564700006",
@@ -17554,7 +16696,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 53
+      "index": 51
     },
     {
       "uid": "WOS:000331069300042",
@@ -17589,37 +16731,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 52
-    },
-    {
-      "uid": "WOS:000334003400015",
-      "title": "Vapor pressure and isobaric vapor-liquid equilibrium for dichloronitrobenzene isomers",
-      "authors": "Ganbing Yao, Zhipeng Yang, Bin Zhang, <strong>Hui Xu</strong>, Hongkun Zhao",
-      "journal": "Fluid Phase Equilibria",
-      "year": 2014,
-      "year_group": "2014及以前",
-      "date": "2014-APR 15",
-      "volume": "367",
-      "issue": "",
-      "page": "103-108",
-      "doi": "10.1016/j.fluid.2014.01.034",
-      "url": "https://doi.org/10.1016/j.fluid.2014.01.034",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000334003400015&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 11,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 51
+      "index": 50
     },
     {
       "uid": "WOS:000333720000005",
@@ -17656,7 +16768,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 50
+      "index": 49
     },
     {
       "uid": "WOS:000326416900061",
@@ -17696,7 +16808,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 49
+      "index": 48
     },
     {
       "uid": "WOS:000323601700005",
@@ -17731,7 +16843,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 48
+      "index": 47
     },
     {
       "uid": "WOS:000325601000012",
@@ -17773,36 +16885,6 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 47
-    },
-    {
-      "uid": "WOS:000327004300039",
-      "title": "Measurement and calculation of solid-liquid phase equilibrium for ternary 4-chlorophthalic anhydride+3-chlorophthalic anhydride plus acetone system",
-      "authors": "Rongrong Li, Zhipeng Yang, <strong>Hui Xu</strong>, Hongkun Zhao",
-      "journal": "Fluid Phase Equilibria",
-      "year": 2013,
-      "year_group": "2014及以前",
-      "date": "2013-NOV 25",
-      "volume": "358",
-      "issue": "",
-      "page": "319-325",
-      "doi": "10.1016/j.fluid.2013.08.032",
-      "url": "https://doi.org/10.1016/j.fluid.2013.08.032",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000327004300039&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 1,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
       "index": 46
     },
     {
