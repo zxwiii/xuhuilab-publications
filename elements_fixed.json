@@ -17,7 +17,7 @@
 "WOS:001719785600004": {"title": "Kilowatt-scale alkali-cation-free CO2 electrolysis via accelerating mass transfer", "els": "", "mats": "", "use": "co2"},
 "WOS:001684176600001": {"title": "Atomic-level Mn incorporation into Co3O4 for selective CO2 photoreduction in pure water under dilute CO2 atmosphere", "els": "O Mn Co", "mats": "Mn Co3O4", "use": "co2"},
 "WOS:001679862900005": {"title": "Rational design of donor-acceptor structured tubular carbon nitride modulates charge distribution for photocatalytic hydrogen evolution", "els": "C N", "mats": "C3N4", "use": "h2"},
-"WOS:001706065800001": {"title": "Buffering the local pH via alkaline-earth metals-modified Cu@C electrocatalyst to boost CO2 methanation", "els": "C Mg Ca Cu Ba", "mats": "Cu", "use": "co2"},
+"WOS:001706065800001": {"title": "Buffering the local pH via alkaline-earth metals-modified Cu@C electrocatalyst to boost CO2 methanation", "els": "C Mg Ca Cu Ba", "mats": "Cu@C", "use": "co2"},
 "WOS:001736549700001": {"title": "Size-Engineered PdCd Nanocubes Enable Intermediate Desorption for Enhanced Durability in Ethylene Glycol Electrooxidation", "els": "Pd Cd", "mats": "PdCd", "use": "store"},
 "WOS:001486305700001": {"title": "Enhancing photocatalytic CO2 reduction by fabricating intimate contact interfacial of SnIn4S8/Co3O4 2D-2D heterojunction photocatalyst", "els": "O S Co In Sn", "mats": "SnIn4S8 Co3O4", "use": "co2"},
 "WOS:001565595700001": {"title": "Wearable H2S Sensors with Enhanced Humidity Tolerance: Microcrumpled SnO2 Quantum-Wire Films for Real-Time Room-Temperature Gas Monitoring", "els": "O Sn", "mats": "SnO2", "use": "sense"},
