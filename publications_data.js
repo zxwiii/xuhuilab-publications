@@ -1,11 +1,11 @@
 /**
  * 许晖课题组 (xuhuilab.com) 论文成果与多维筛选数据包
- * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月24日
+ * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月25日
  */
 window.XH_PUBLICATIONS_DATA = {
   "meta": {
     "total": 493,
-    "updated_at": "2026年12月24日",
+    "updated_at": "2026年12月25日",
     "source": "Clarivate Web of Science (核心合集)",
     "selected_count": 30,
     "esi_count": 27,
