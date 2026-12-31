@@ -1,11 +1,11 @@
 /**
  * 许晖课题组 (xuhuilab.com) 论文成果与多维筛选数据包
- * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月31日
+ * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2027年01月01日
  */
 window.XH_PUBLICATIONS_DATA = {
   "meta": {
-    "total": 493,
-    "updated_at": "2026年12月31日",
+    "total": 489,
+    "updated_at": "2027年01月01日",
     "source": "Clarivate Web of Science (核心合集)",
     "selected_count": 30,
     "esi_count": 27,
@@ -29,12 +29,12 @@ window.XH_PUBLICATIONS_DATA = {
       "Small": 7
     },
     "topic_stats": {
-      "photocat": 373,
+      "photocat": 370,
       "co2": 82,
       "electrocat": 65,
-      "c3n4_2d": 286,
-      "env": 153,
-      "materials": 14,
+      "c3n4_2d": 284,
+      "env": 151,
+      "materials": 13,
       "energy": 103,
       "ionic": 40,
       "biomass": 18,
@@ -45,19 +45,19 @@ window.XH_PUBLICATIONS_DATA = {
         "id": "photocat",
         "name_cn": "光催化",
         "name_en": "Photocatalysis",
-        "count": 373
+        "count": 370
       },
       {
         "id": "c3n4_2d",
         "name_cn": "碳氮材料与二维半导体",
         "name_en": "Carbon Nitride & 2D Materials",
-        "count": 286
+        "count": 284
       },
       {
         "id": "env",
         "name_cn": "环境催化",
         "name_en": "Environmental Catalysis",
-        "count": 153
+        "count": 151
       },
       {
         "id": "energy",
@@ -99,7 +99,7 @@ window.XH_PUBLICATIONS_DATA = {
         "id": "materials",
         "name_cn": "功能材料与基础研究",
         "name_en": "Advanced Functional Materials",
-        "count": 14
+        "count": 13
       }
     ]
   },
@@ -137,7 +137,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 493
+      "index": 489
     },
     {
       "uid": "WOS:001842817000001",
@@ -176,7 +176,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Angew. Chem."
       ],
-      "index": 492
+      "index": 488
     },
     {
       "uid": "WOS:001794516400001",
@@ -220,7 +220,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "CES"
       ],
-      "index": 491
+      "index": 487
     },
     {
       "uid": "WOS:001938505600001",
@@ -250,7 +250,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 490
+      "index": 486
     },
     {
       "uid": "WOS:001884655400001",
@@ -287,7 +287,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 489
+      "index": 485
     },
     {
       "uid": "WOS:001718265400001",
@@ -322,7 +322,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 488
+      "index": 484
     },
     {
       "uid": "WOS:001668263100001",
@@ -362,7 +362,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 487
+      "index": 483
     },
     {
       "uid": "WOS:001799203100001",
@@ -397,7 +397,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 486
+      "index": 482
     },
     {
       "uid": "WOS:001708313100001",
@@ -436,7 +436,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AIChE J."
       ],
-      "index": 485
+      "index": 481
     },
     {
       "uid": "WOS:001795486900001",
@@ -475,7 +475,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 484
+      "index": 480
     },
     {
       "uid": "WOS:001702248400001",
@@ -517,7 +517,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 483
+      "index": 479
     },
     {
       "uid": "WOS:001754298800001",
@@ -547,7 +547,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 482
+      "index": 478
     },
     {
       "uid": "WOS:001643696100001",
@@ -581,7 +581,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 481
+      "index": 477
     },
     {
       "uid": "WOS:001576844100002",
@@ -616,7 +616,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 480
+      "index": 476
     },
     {
       "uid": "WOS:001602888400001",
@@ -658,7 +658,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 479
+      "index": 475
     },
     {
       "uid": "WOS:001719785600004",
@@ -692,7 +692,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Nat. Commun."
       ],
-      "index": 478
+      "index": 474
     },
     {
       "uid": "WOS:001684176600001",
@@ -729,7 +729,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 477
+      "index": 473
     },
     {
       "uid": "WOS:001679862900005",
@@ -769,7 +769,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 476
+      "index": 472
     },
     {
       "uid": "WOS:001706065800001",
@@ -806,7 +806,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 475
+      "index": 471
     },
     {
       "uid": "WOS:001736549700001",
@@ -836,7 +836,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 474
+      "index": 470
     },
     {
       "uid": "WOS:001486305700001",
@@ -871,7 +871,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 473
+      "index": 469
     },
     {
       "uid": "WOS:001565595700001",
@@ -901,7 +901,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 472
+      "index": 468
     },
     {
       "uid": "WOS:001602535100001",
@@ -931,7 +931,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 471
+      "index": 467
     },
     {
       "uid": "WOS:001589640700023",
@@ -963,7 +963,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 470
+      "index": 466
     },
     {
       "uid": "WOS:001599333800001",
@@ -998,7 +998,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 469
+      "index": 465
     },
     {
       "uid": "WOS:001606055100005",
@@ -1038,7 +1038,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 468
+      "index": 464
     },
     {
       "uid": "WOS:001423333600001",
@@ -1083,7 +1083,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 467
+      "index": 463
     },
     {
       "uid": "WOS:001422207900001",
@@ -1113,7 +1113,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 466
+      "index": 462
     },
     {
       "uid": "WOS:001421567000001",
@@ -1153,7 +1153,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 465
+      "index": 461
     },
     {
       "uid": "WOS:001485359300001",
@@ -1198,7 +1198,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "ACS Catal."
       ],
-      "index": 464
+      "index": 460
     },
     {
       "uid": "WOS:001462055300001",
@@ -1233,7 +1233,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 463
+      "index": 459
     },
     {
       "uid": "WOS:001427367200001",
@@ -1268,7 +1268,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 462
+      "index": 458
     },
     {
       "uid": "WOS:001456378700042",
@@ -1318,7 +1318,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 461
+      "index": 457
     },
     {
       "uid": "WOS:001368213200001",
@@ -1350,7 +1350,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 460
+      "index": 456
     },
     {
       "uid": "WOS:001416574300001",
@@ -1398,7 +1398,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 459
+      "index": 455
     },
     {
       "uid": "WOS:001505454200001",
@@ -1438,7 +1438,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 458
+      "index": 454
     },
     {
       "uid": "WOS:001436962200001",
@@ -1478,7 +1478,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 457
+      "index": 453
     },
     {
       "uid": "WOS:001412670400001",
@@ -1508,7 +1508,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 456
+      "index": 452
     },
     {
       "uid": "WOS:001469827000001",
@@ -1548,7 +1548,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 455
+      "index": 451
     },
     {
       "uid": "WOS:001525720200001",
@@ -1590,7 +1590,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 454
+      "index": 450
     },
     {
       "uid": "WOS:001209721500001",
@@ -1628,7 +1628,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Small"
       ],
-      "index": 453
+      "index": 449
     },
     {
       "uid": "WOS:001389967400001",
@@ -1663,7 +1663,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 452
+      "index": 448
     },
     {
       "uid": "WOS:001403565600001",
@@ -1693,7 +1693,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 451
+      "index": 447
     },
     {
       "uid": "WOS:001272109500001",
@@ -1723,7 +1723,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 450
+      "index": 446
     },
     {
       "uid": "WOS:001407945500001",
@@ -1762,7 +1762,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "CES"
       ],
-      "index": 449
+      "index": 445
     },
     {
       "uid": "WOS:001401915600001",
@@ -1797,7 +1797,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 448
+      "index": 444
     },
     {
       "uid": "WOS:001398424300001",
@@ -1837,7 +1837,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 447
+      "index": 443
     },
     {
       "uid": "WOS:001344447900001",
@@ -1877,7 +1877,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 446
+      "index": 442
     },
     {
       "uid": "WOS:001492321700005",
@@ -1912,7 +1912,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 445
+      "index": 441
     },
     {
       "uid": "WOS:001324365500001",
@@ -1949,7 +1949,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 444
+      "index": 440
     },
     {
       "uid": "WOS:001529858400004",
@@ -1984,7 +1984,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 443
+      "index": 439
     },
     {
       "uid": "WOS:001625431700021",
@@ -2021,7 +2021,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 442
+      "index": 438
     },
     {
       "uid": "WOS:001599451500001",
@@ -2056,7 +2056,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 441
+      "index": 437
     },
     {
       "uid": "WOS:001600363000002",
@@ -2101,7 +2101,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 440
+      "index": 436
     },
     {
       "uid": "WOS:001456594400001",
@@ -2139,7 +2139,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 439
+      "index": 435
     },
     {
       "uid": "WOS:001441436100001",
@@ -2181,7 +2181,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 438
+      "index": 434
     },
     {
       "uid": "WOS:001485544000001",
@@ -2213,7 +2213,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 437
+      "index": 433
     },
     {
       "uid": "WOS:001428197900001",
@@ -2253,7 +2253,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 436
+      "index": 432
     },
     {
       "uid": "WOS:001471386600001",
@@ -2292,7 +2292,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 435
+      "index": 431
     },
     {
       "uid": "WOS:001397250600001",
@@ -2327,7 +2327,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 434
+      "index": 430
     },
     {
       "uid": "WOS:001264976800001",
@@ -2357,7 +2357,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 433
+      "index": 429
     },
     {
       "uid": "WOS:001265010500001",
@@ -2392,7 +2392,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 432
+      "index": 428
     },
     {
       "uid": "WOS:001284046700001",
@@ -2437,7 +2437,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 431
+      "index": 427
     },
     {
       "uid": "WOS:001232046600001",
@@ -2472,7 +2472,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 430
+      "index": 426
     },
     {
       "uid": "WOS:001263857700001",
@@ -2507,7 +2507,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 429
+      "index": 425
     },
     {
       "uid": "WOS:001217436100001",
@@ -2547,7 +2547,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 428
+      "index": 424
     },
     {
       "uid": "WOS:001271734300001",
@@ -2582,7 +2582,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 427
+      "index": 423
     },
     {
       "uid": "WOS:001272580700001",
@@ -2621,7 +2621,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "CES"
       ],
-      "index": 426
+      "index": 422
     },
     {
       "uid": "WOS:001318849100001",
@@ -2656,7 +2656,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 425
+      "index": 421
     },
     {
       "uid": "WOS:001327423200001",
@@ -2686,7 +2686,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 424
+      "index": 420
     },
     {
       "uid": "WOS:001332741100001",
@@ -2723,7 +2723,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 423
+      "index": 419
     },
     {
       "uid": "WOS:001332615500001",
@@ -2760,7 +2760,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 422
+      "index": 418
     },
     {
       "uid": "WOS:001341133400006",
@@ -2795,7 +2795,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 421
+      "index": 417
     },
     {
       "uid": "WOS:001200527500001",
@@ -2830,7 +2830,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 420
+      "index": 416
     },
     {
       "uid": "WOS:001144545600001",
@@ -2867,7 +2867,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 419
+      "index": 415
     },
     {
       "uid": "WOS:001154776900001",
@@ -2897,7 +2897,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 418
+      "index": 414
     },
     {
       "uid": "WOS:001147353700001",
@@ -2932,7 +2932,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 417
+      "index": 413
     },
     {
       "uid": "WOS:001141059300001",
@@ -2977,7 +2977,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 416
+      "index": 412
     },
     {
       "uid": "WOS:001091757600001",
@@ -3019,7 +3019,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 415
+      "index": 411
     },
     {
       "uid": "WOS:001223772200001",
@@ -3049,7 +3049,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 414
+      "index": 410
     },
     {
       "uid": "WOS:001227027500001",
@@ -3079,7 +3079,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 413
+      "index": 409
     },
     {
       "uid": "WOS:001270087500001",
@@ -3109,7 +3109,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 412
+      "index": 408
     },
     {
       "uid": "WOS:001127126200001",
@@ -3144,7 +3144,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 411
+      "index": 407
     },
     {
       "uid": "WOS:001137088500002",
@@ -3160,7 +3160,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1038/s41560-023-01415-4",
       "url": "https://doi.org/10.1038/s41560-023-01415-4",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:001137088500002&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 285,
+      "citations": 286,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -3184,7 +3184,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Nat. Energy"
       ],
-      "index": 410
+      "index": 406
     },
     {
       "uid": "WOS:001164703900001",
@@ -3229,7 +3229,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 409
+      "index": 405
     },
     {
       "uid": "WOS:001124694200001",
@@ -3264,7 +3264,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 408
+      "index": 404
     },
     {
       "uid": "WOS:001303908500001",
@@ -3299,7 +3299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 407
+      "index": 403
     },
     {
       "uid": "WOS:001383197500001",
@@ -3329,7 +3329,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 406
+      "index": 402
     },
     {
       "uid": "WOS:001366146200001",
@@ -3369,7 +3369,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 405
+      "index": 401
     },
     {
       "uid": "WOS:001358437600001",
@@ -3406,7 +3406,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 404
+      "index": 400
     },
     {
       "uid": "WOS:001267867300001",
@@ -3441,7 +3441,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 403
+      "index": 399
     },
     {
       "uid": "WOS:001325446800001",
@@ -3476,7 +3476,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 402
+      "index": 398
     },
     {
       "uid": "WOS:001243163600001",
@@ -3516,7 +3516,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 401
+      "index": 397
     },
     {
       "uid": "WOS:001238133000001",
@@ -3551,7 +3551,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 400
+      "index": 396
     },
     {
       "uid": "WOS:001231804700001",
@@ -3591,7 +3591,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 399
+      "index": 395
     },
     {
       "uid": "WOS:001184167500001",
@@ -3631,7 +3631,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 398
+      "index": 394
     },
     {
       "uid": "WOS:001158323100001",
@@ -3671,7 +3671,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 397
+      "index": 393
     },
     {
       "uid": "WOS:001217483300001",
@@ -3703,7 +3703,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 396
+      "index": 392
     },
     {
       "uid": "WOS:001197543400001",
@@ -3733,7 +3733,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 395
+      "index": 391
     },
     {
       "uid": "WOS:000996416000001",
@@ -3773,7 +3773,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 394
+      "index": 390
     },
     {
       "uid": "WOS:000972815900001",
@@ -3808,7 +3808,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 393
+      "index": 389
     },
     {
       "uid": "WOS:001059781800001",
@@ -3843,7 +3843,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 392
+      "index": 388
     },
     {
       "uid": "WOS:001002401100001",
@@ -3880,7 +3880,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 391
+      "index": 387
     },
     {
       "uid": "WOS:001235118200001",
@@ -3920,7 +3920,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 390
+      "index": 386
     },
     {
       "uid": "WOS:000996712100001",
@@ -3960,7 +3960,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 389
+      "index": 385
     },
     {
       "uid": "WOS:000972334900001",
@@ -4005,7 +4005,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 388
+      "index": 384
     },
     {
       "uid": "WOS:000950416700001",
@@ -4047,7 +4047,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 387
+      "index": 383
     },
     {
       "uid": "WOS:000924178900001",
@@ -4087,7 +4087,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 386
+      "index": 382
     },
     {
       "uid": "WOS:000999059800001",
@@ -4117,7 +4117,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 385
+      "index": 381
     },
     {
       "uid": "WOS:000971162900001",
@@ -4152,7 +4152,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Nano Energy"
       ],
-      "index": 384
+      "index": 380
     },
     {
       "uid": "WOS:000964040000001",
@@ -4187,7 +4187,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 383
+      "index": 379
     },
     {
       "uid": "WOS:001042725800001",
@@ -4232,7 +4232,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 382
+      "index": 378
     },
     {
       "uid": "WOS:001053512700001",
@@ -4274,7 +4274,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 381
+      "index": 377
     },
     {
       "uid": "WOS:000882026700002",
@@ -4314,7 +4314,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 380
+      "index": 376
     },
     {
       "uid": "WOS:000915478600001",
@@ -4354,7 +4354,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 379
+      "index": 375
     },
     {
       "uid": "WOS:000885888200002",
@@ -4384,7 +4384,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 378
+      "index": 374
     },
     {
       "uid": "WOS:000862854800002",
@@ -4400,7 +4400,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.cej.2022.138392",
       "url": "https://doi.org/10.1016/j.cej.2022.138392",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000862854800002&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 104,
+      "citations": 105,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4427,7 +4427,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 377
+      "index": 373
     },
     {
       "uid": "WOS:000876181700004",
@@ -4462,7 +4462,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 376
+      "index": 372
     },
     {
       "uid": "WOS:000910944500005",
@@ -4478,7 +4478,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/s1872-2067(22)64152-4",
       "url": "https://doi.org/10.1016/s1872-2067(22)64152-4",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000910944500005&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 96,
+      "citations": 97,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4499,7 +4499,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 375
+      "index": 371
     },
     {
       "uid": "WOS:000867133600002",
@@ -4515,7 +4515,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.apcatb.2022.122005",
       "url": "https://doi.org/10.1016/j.apcatb.2022.122005",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000867133600002&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 86,
+      "citations": 87,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -4537,7 +4537,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 374
+      "index": 370
     },
     {
       "uid": "WOS:000891624200001",
@@ -4572,7 +4572,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 373
+      "index": 369
     },
     {
       "uid": "WOS:000890482200002",
@@ -4612,7 +4612,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 372
+      "index": 368
     },
     {
       "uid": "WOS:000897679200001",
@@ -4647,7 +4647,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 371
+      "index": 367
     },
     {
       "uid": "WOS:000908345000003",
@@ -4682,7 +4682,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 370
+      "index": 366
     },
     {
       "uid": "WOS:000909634800001",
@@ -4722,7 +4722,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 369
+      "index": 365
     },
     {
       "uid": "WOS:001107114100001",
@@ -4762,7 +4762,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 368
+      "index": 364
     },
     {
       "uid": "WOS:001069752900001",
@@ -4792,7 +4792,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 367
+      "index": 363
     },
     {
       "uid": "WOS:001064961300001",
@@ -4827,7 +4827,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 366
+      "index": 362
     },
     {
       "uid": "WOS:001119696000001",
@@ -4864,7 +4864,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 365
+      "index": 361
     },
     {
       "uid": "WOS:001104701800001",
@@ -4899,7 +4899,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 364
+      "index": 360
     },
     {
       "uid": "WOS:001120836200001",
@@ -4941,7 +4941,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "ESI Top 1%"
       ],
-      "index": 363
+      "index": 359
     },
     {
       "uid": "WOS:001074868300001",
@@ -4980,7 +4980,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AIChE J."
       ],
-      "index": 362
+      "index": 358
     },
     {
       "uid": "WOS:000965661900001",
@@ -4996,7 +4996,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.cej.2023.141841",
       "url": "https://doi.org/10.1016/j.cej.2023.141841",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000965661900001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 92,
+      "citations": 93,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -5023,7 +5023,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 361
+      "index": 357
     },
     {
       "uid": "WOS:000928317600001",
@@ -5063,7 +5063,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 360
+      "index": 356
     },
     {
       "uid": "WOS:000998467800001",
@@ -5108,7 +5108,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 359
+      "index": 355
     },
     {
       "uid": "WOS:000848125000001",
@@ -5143,7 +5143,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 358
+      "index": 354
     },
     {
       "uid": "WOS:000855187600011",
@@ -5183,7 +5183,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 357
+      "index": 353
     },
     {
       "uid": "WOS:000810431400007",
@@ -5223,7 +5223,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 356
+      "index": 352
     },
     {
       "uid": "WOS:000862366800001",
@@ -5267,7 +5267,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 355
+      "index": 351
     },
     {
       "uid": "WOS:000861487200001",
@@ -5302,7 +5302,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 354
+      "index": 350
     },
     {
       "uid": "WOS:000861383200003",
@@ -5342,7 +5342,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 353
+      "index": 349
     },
     {
       "uid": "WOS:000860344100002",
@@ -5382,7 +5382,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 352
+      "index": 348
     },
     {
       "uid": "WOS:000813345200003",
@@ -5427,7 +5427,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 351
+      "index": 347
     },
     {
       "uid": "WOS:000870707800002",
@@ -5457,7 +5457,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 350
+      "index": 346
     },
     {
       "uid": "WOS:000749775800002",
@@ -5487,7 +5487,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 349
+      "index": 345
     },
     {
       "uid": "WOS:000779903900003",
@@ -5527,7 +5527,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 348
+      "index": 344
     },
     {
       "uid": "WOS:000779008100001",
@@ -5562,7 +5562,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 347
+      "index": 343
     },
     {
       "uid": "WOS:000778498500011",
@@ -5599,7 +5599,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 346
+      "index": 342
     },
     {
       "uid": "WOS:000755242300001",
@@ -5634,7 +5634,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 345
+      "index": 341
     },
     {
       "uid": "WOS:000780214300062",
@@ -5668,7 +5668,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Nano"
       ],
-      "index": 344
+      "index": 340
     },
     {
       "uid": "WOS:000809661700002",
@@ -5708,7 +5708,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 343
+      "index": 339
     },
     {
       "uid": "WOS:000734064600001",
@@ -5748,7 +5748,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 342
+      "index": 338
     },
     {
       "uid": "WOS:000794046700001",
@@ -5778,7 +5778,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 341
+      "index": 337
     },
     {
       "uid": "WOS:000736579100006",
@@ -5813,7 +5813,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 340
+      "index": 336
     },
     {
       "uid": "WOS:000772010800007",
@@ -5848,7 +5848,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 339
+      "index": 335
     },
     {
       "uid": "WOS:000819477500001",
@@ -5897,7 +5897,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Catal."
       ],
-      "index": 338
+      "index": 334
     },
     {
       "uid": "WOS:000779727800002",
@@ -5929,7 +5929,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 337
+      "index": 333
     },
     {
       "uid": "WOS:000784203400004",
@@ -5969,7 +5969,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 336
+      "index": 332
     },
     {
       "uid": "WOS:000768644900001",
@@ -6009,7 +6009,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 335
+      "index": 331
     },
     {
       "uid": "WOS:000719496400001",
@@ -6049,7 +6049,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 334
+      "index": 330
     },
     {
       "uid": "WOS:000704395600011",
@@ -6084,7 +6084,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 333
+      "index": 329
     },
     {
       "uid": "WOS:000720135800004",
@@ -6129,7 +6129,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 332
+      "index": 328
     },
     {
       "uid": "WOS:000749969500008",
@@ -6164,7 +6164,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 331
+      "index": 327
     },
     {
       "uid": "WOS:000741145400004",
@@ -6201,7 +6201,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 330
+      "index": 326
     },
     {
       "uid": "WOS:000728401100003",
@@ -6243,7 +6243,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 329
+      "index": 325
     },
     {
       "uid": "WOS:000884761300002",
@@ -6283,7 +6283,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 328
+      "index": 324
     },
     {
       "uid": "WOS:000870761800001",
@@ -6299,7 +6299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1002/anie.202211396",
       "url": "https://doi.org/10.1002/anie.202211396",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000870761800001&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 282,
+      "citations": 283,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -6323,7 +6323,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 327
+      "index": 323
     },
     {
       "uid": "WOS:000894101700001",
@@ -6353,7 +6353,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 326
+      "index": 322
     },
     {
       "uid": "WOS:000862898100004",
@@ -6393,7 +6393,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 325
+      "index": 321
     },
     {
       "uid": "WOS:000892520100001",
@@ -6430,7 +6430,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 324
+      "index": 320
     },
     {
       "uid": "WOS:000900601900001",
@@ -6465,7 +6465,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 323
+      "index": 319
     },
     {
       "uid": "WOS:000933916500006",
@@ -6500,7 +6500,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 322
+      "index": 318
     },
     {
       "uid": "WOS:000891322900001",
@@ -6535,7 +6535,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 321
+      "index": 317
     },
     {
       "uid": "WOS:000855712400001",
@@ -6575,7 +6575,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 320
+      "index": 316
     },
     {
       "uid": "WOS:000795774900001",
@@ -6610,7 +6610,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 319
+      "index": 315
     },
     {
       "uid": "WOS:000764249100001",
@@ -6645,7 +6645,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 318
+      "index": 314
     },
     {
       "uid": "WOS:000768792400003",
@@ -6680,7 +6680,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 317
+      "index": 313
     },
     {
       "uid": "WOS:000681039600094",
@@ -6720,7 +6720,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 316
+      "index": 312
     },
     {
       "uid": "WOS:000672570400003",
@@ -6758,7 +6758,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 315
+      "index": 311
     },
     {
       "uid": "WOS:000687113600001",
@@ -6800,7 +6800,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 314
+      "index": 310
     },
     {
       "uid": "WOS:000681597300001",
@@ -6845,7 +6845,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 313
+      "index": 309
     },
     {
       "uid": "WOS:000717654200001",
@@ -6880,7 +6880,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 312
+      "index": 308
     },
     {
       "uid": "WOS:000704132500007",
@@ -6920,7 +6920,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 311
+      "index": 307
     },
     {
       "uid": "WOS:000710443200001",
@@ -6960,7 +6960,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 310
+      "index": 306
     },
     {
       "uid": "WOS:000655602500007",
@@ -6995,7 +6995,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 309
+      "index": 305
     },
     {
       "uid": "WOS:000636785500007",
@@ -7030,7 +7030,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 308
+      "index": 304
     },
     {
       "uid": "WOS:000636588600001",
@@ -7070,7 +7070,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 307
+      "index": 303
     },
     {
       "uid": "WOS:000626852100001",
@@ -7105,7 +7105,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 306
+      "index": 302
     },
     {
       "uid": "WOS:000608923600003",
@@ -7145,7 +7145,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 305
+      "index": 301
     },
     {
       "uid": "WOS:000582726000009",
@@ -7182,7 +7182,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 304
+      "index": 300
     },
     {
       "uid": "WOS:000605249800006",
@@ -7229,7 +7229,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 303
+      "index": 299
     },
     {
       "uid": "WOS:000657622200014",
@@ -7269,7 +7269,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 302
+      "index": 298
     },
     {
       "uid": "WOS:000638222800004",
@@ -7311,7 +7311,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 301
+      "index": 297
     },
     {
       "uid": "WOS:000649688600001",
@@ -7350,7 +7350,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Nano Energy"
       ],
-      "index": 300
+      "index": 296
     },
     {
       "uid": "WOS:000581684900040",
@@ -7395,7 +7395,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 299
+      "index": 295
     },
     {
       "uid": "WOS:000706435300001",
@@ -7430,7 +7430,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 298
+      "index": 294
     },
     {
       "uid": "WOS:000613637800028",
@@ -7465,7 +7465,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 297
+      "index": 293
     },
     {
       "uid": "WOS:000580404400014",
@@ -7500,7 +7500,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 296
+      "index": 292
     },
     {
       "uid": "WOS:001065074500012",
@@ -7545,7 +7545,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 295
+      "index": 291
     },
     {
       "uid": "WOS:000595156500018",
@@ -7597,7 +7597,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 294
+      "index": 290
     },
     {
       "uid": "WOS:000626629900001",
@@ -7637,7 +7637,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 293
+      "index": 289
     },
     {
       "uid": "WOS:000605533000003",
@@ -7682,7 +7682,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 292
+      "index": 288
     },
     {
       "uid": "WOS:000594859200012",
@@ -7722,7 +7722,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 291
+      "index": 287
     },
     {
       "uid": "WOS:000582725500011",
@@ -7759,7 +7759,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 290
+      "index": 286
     },
     {
       "uid": "WOS:000591345400004",
@@ -7801,7 +7801,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 289
+      "index": 285
     },
     {
       "uid": "WOS:000707126000216",
@@ -7843,7 +7843,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 288
+      "index": 284
     },
     {
       "uid": "WOS:000707126000208",
@@ -7895,7 +7895,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 287
+      "index": 283
     },
     {
       "uid": "WOS:000711394500003",
@@ -7935,7 +7935,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 286
+      "index": 282
     },
     {
       "uid": "WOS:000696169200001",
@@ -7970,7 +7970,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 285
+      "index": 281
     },
     {
       "uid": "WOS:000691785200056",
@@ -7986,7 +7986,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1021/acsami.1c12692",
       "url": "https://doi.org/10.1021/acsami.1c12692",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000691785200056&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 65,
+      "citations": 66,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -8010,7 +8010,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 284
+      "index": 280
     },
     {
       "uid": "WOS:000681089300009",
@@ -8045,7 +8045,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 283
+      "index": 279
     },
     {
       "uid": "WOS:000620361700003",
@@ -8085,7 +8085,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 282
+      "index": 278
     },
     {
       "uid": "WOS:000614726800005",
@@ -8120,7 +8120,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 281
+      "index": 277
     },
     {
       "uid": "WOS:000607727300024",
@@ -8155,7 +8155,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 280
+      "index": 276
     },
     {
       "uid": "WOS:000541924000038",
@@ -8195,7 +8195,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 279
+      "index": 275
     },
     {
       "uid": "WOS:000575557800030",
@@ -8225,7 +8225,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 278
+      "index": 274
     },
     {
       "uid": "WOS:000551969200072",
@@ -8267,7 +8267,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 277
+      "index": 273
     },
     {
       "uid": "WOS:000540732600011",
@@ -8299,7 +8299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 276
+      "index": 272
     },
     {
       "uid": "WOS:000589891400038",
@@ -8334,7 +8334,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 275
+      "index": 271
     },
     {
       "uid": "WOS:000581780400076",
@@ -8369,7 +8369,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 274
+      "index": 270
     },
     {
       "uid": "WOS:000552015900069",
@@ -8411,7 +8411,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 273
+      "index": 269
     },
     {
       "uid": "WOS:000614552900042",
@@ -8441,7 +8441,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 272
+      "index": 268
     },
     {
       "uid": "WOS:000514857400084",
@@ -8476,7 +8476,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 271
+      "index": 267
     },
     {
       "uid": "WOS:000527331600112",
@@ -8508,7 +8508,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 270
+      "index": 266
     },
     {
       "uid": "WOS:000530670200035",
@@ -8542,7 +8542,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Nano Energy"
       ],
-      "index": 269
+      "index": 265
     },
     {
       "uid": "WOS:000520021200122",
@@ -8587,7 +8587,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 268
+      "index": 264
     },
     {
       "uid": "WOS:000520021200087",
@@ -8627,7 +8627,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 267
+      "index": 263
     },
     {
       "uid": "WOS:000526311000036",
@@ -8667,7 +8667,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 266
+      "index": 262
     },
     {
       "uid": "WOS:000555518200021",
@@ -8697,7 +8697,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 265
+      "index": 261
     },
     {
       "uid": "WOS:000532683200019",
@@ -8740,7 +8740,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 264
+      "index": 260
     },
     {
       "uid": "WOS:000509432200018",
@@ -8780,7 +8780,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 263
+      "index": 259
     },
     {
       "uid": "WOS:000502046200022",
@@ -8820,7 +8820,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 262
+      "index": 258
     },
     {
       "uid": "WOS:000494815600141",
@@ -8857,7 +8857,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 261
+      "index": 257
     },
     {
       "uid": "WOS:000535839500010",
@@ -8897,7 +8897,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 260
+      "index": 256
     },
     {
       "uid": "WOS:000511447700002",
@@ -8937,7 +8937,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 259
+      "index": 255
     },
     {
       "uid": "WOS:000513861400010",
@@ -8977,7 +8977,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 258
+      "index": 254
     },
     {
       "uid": "WOS:000508718500001",
@@ -9017,7 +9017,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 257
+      "index": 253
     },
     {
       "uid": "WOS:000508742700101",
@@ -9052,7 +9052,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 256
+      "index": 252
     },
     {
       "uid": "WOS:000504130200058",
@@ -9097,7 +9097,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 255
+      "index": 251
     },
     {
       "uid": "WOS:000503381200082",
@@ -9140,7 +9140,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "CEJ"
       ],
-      "index": 254
+      "index": 250
     },
     {
       "uid": "WOS:000517270500022",
@@ -9185,7 +9185,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 253
+      "index": 249
     },
     {
       "uid": "WOS:000514749500023",
@@ -9225,7 +9225,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 252
+      "index": 248
     },
     {
       "uid": "WOS:000587670300001",
@@ -9262,7 +9262,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Small"
       ],
-      "index": 251
+      "index": 247
     },
     {
       "uid": "WOS:000544626300006",
@@ -9297,7 +9297,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 250
+      "index": 246
     },
     {
       "uid": "WOS:000522517700001",
@@ -9337,7 +9337,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 249
+      "index": 245
     },
     {
       "uid": "WOS:000658740900009",
@@ -9353,7 +9353,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.xcrp.2020.100051",
       "url": "https://doi.org/10.1016/j.xcrp.2020.100051",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000658740900009&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 124,
+      "citations": 125,
       "is_first_author": false,
       "is_corr_author": true,
       "is_first_or_corr": true,
@@ -9370,7 +9370,7 @@ window.XH_PUBLICATIONS_DATA = {
         "Selected",
         "代表作"
       ],
-      "index": 248
+      "index": 244
     },
     {
       "uid": "WOS:000534090000017",
@@ -9400,7 +9400,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 247
+      "index": 243
     },
     {
       "uid": "WOS:000521653900017",
@@ -9445,7 +9445,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 246
+      "index": 242
     },
     {
       "uid": "WOS:000510526000014",
@@ -9461,7 +9461,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1016/j.apcatb.2019.118314",
       "url": "https://doi.org/10.1016/j.apcatb.2019.118314",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000510526000014&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 279,
+      "citations": 280,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -9488,7 +9488,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 245
+      "index": 241
     },
     {
       "uid": "WOS:000485039800049",
@@ -9518,7 +9518,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 244
+      "index": 240
     },
     {
       "uid": "WOS:000483341100043",
@@ -9553,7 +9553,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 243
+      "index": 239
     },
     {
       "uid": "WOS:000472709100014",
@@ -9598,7 +9598,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 242
+      "index": 238
     },
     {
       "uid": "WOS:000492801600039",
@@ -9642,7 +9642,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "ACS Nano"
       ],
-      "index": 241
+      "index": 237
     },
     {
       "uid": "WOS:000475764300016",
@@ -9672,7 +9672,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 240
+      "index": 236
     },
     {
       "uid": "WOS:000483451200068",
@@ -9719,7 +9719,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 239
+      "index": 235
     },
     {
       "uid": "WOS:000483451200072",
@@ -9767,7 +9767,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 238
+      "index": 234
     },
     {
       "uid": "WOS:000487657000005",
@@ -9802,7 +9802,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 237
+      "index": 233
     },
     {
       "uid": "WOS:000486177700070",
@@ -9842,7 +9842,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 236
+      "index": 232
     },
     {
       "uid": "WOS:000501653500014",
@@ -9882,7 +9882,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 235
+      "index": 231
     },
     {
       "uid": "WOS:000491301300033",
@@ -9922,7 +9922,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 234
+      "index": 230
     },
     {
       "uid": "WOS:000472455800012",
@@ -9962,7 +9962,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 233
+      "index": 229
     },
     {
       "uid": "WOS:000467661700047",
@@ -10004,7 +10004,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 232
+      "index": 228
     },
     {
       "uid": "WOS:000464744300013",
@@ -10044,7 +10044,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 231
+      "index": 227
     },
     {
       "uid": "WOS:000460687400012",
@@ -10081,7 +10081,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 230
+      "index": 226
     },
     {
       "uid": "WOS:000460964000156",
@@ -10123,7 +10123,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 229
+      "index": 225
     },
     {
       "uid": "WOS:000463290700004",
@@ -10162,7 +10162,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "Small"
       ],
-      "index": 228
+      "index": 224
     },
     {
       "uid": "WOS:000463824300009",
@@ -10194,7 +10194,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 227
+      "index": 223
     },
     {
       "uid": "WOS:000456637900013",
@@ -10229,7 +10229,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 226
+      "index": 222
     },
     {
       "uid": "WOS:000454617200085",
@@ -10264,7 +10264,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 225
+      "index": 221
     },
     {
       "uid": "WOS:000454617200108",
@@ -10299,7 +10299,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 224
+      "index": 220
     },
     {
       "uid": "WOS:000461415700008",
@@ -10329,7 +10329,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 223
+      "index": 219
     },
     {
       "uid": "WOS:000473201200013",
@@ -10374,7 +10374,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 222
+      "index": 218
     },
     {
       "uid": "WOS:000472566400045",
@@ -10406,7 +10406,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 221
+      "index": 217
     },
     {
       "uid": "WOS:000461758800054",
@@ -10436,7 +10436,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 220
+      "index": 216
     },
     {
       "uid": "WOS:000472193200018",
@@ -10471,7 +10471,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 219
+      "index": 215
     },
     {
       "uid": "WOS:000469400200007",
@@ -10506,7 +10506,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 218
+      "index": 214
     },
     {
       "uid": "WOS:000463126200009",
@@ -10549,7 +10549,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 217
+      "index": 213
     },
     {
       "uid": "WOS:000468903200048",
@@ -10584,7 +10584,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 216
+      "index": 212
     },
     {
       "uid": "WOS:000476684900033",
@@ -10614,7 +10614,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 215
+      "index": 211
     },
     {
       "uid": "WOS:000462761700056",
@@ -10649,7 +10649,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 214
+      "index": 210
     },
     {
       "uid": "WOS:000447744200066",
@@ -10679,7 +10679,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 213
+      "index": 209
     },
     {
       "uid": "WOS:000449176700001",
@@ -10709,7 +10709,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 212
+      "index": 208
     },
     {
       "uid": "WOS:000492801100005",
@@ -10749,7 +10749,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 211
+      "index": 207
     },
     {
       "uid": "WOS:000449132900032",
@@ -10779,7 +10779,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 210
+      "index": 206
     },
     {
       "uid": "WOS:000458086100042",
@@ -10814,7 +10814,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 209
+      "index": 205
     },
     {
       "uid": "WOS:000451023500008",
@@ -10849,7 +10849,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 208
+      "index": 204
     },
     {
       "uid": "WOS:000451023500020",
@@ -10889,7 +10889,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 207
+      "index": 203
     },
     {
       "uid": "WOS:000458828000034",
@@ -10934,7 +10934,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Angew. Chem."
       ],
-      "index": 206
+      "index": 202
     },
     {
       "uid": "WOS:000448181000050",
@@ -10971,7 +10971,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 205
+      "index": 201
     },
     {
       "uid": "WOS:000452842500009",
@@ -11016,7 +11016,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 204
+      "index": 200
     },
     {
       "uid": "WOS:000451732100010",
@@ -11058,7 +11058,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "J. Energy Chem."
       ],
-      "index": 203
+      "index": 199
     },
     {
       "uid": "WOS:000449444000047",
@@ -11106,7 +11106,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 202
+      "index": 198
     },
     {
       "uid": "WOS:000494056200049",
@@ -11141,7 +11141,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 201
+      "index": 197
     },
     {
       "uid": "WOS:000506722300015",
@@ -11176,7 +11176,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 200
+      "index": 196
     },
     {
       "uid": "WOS:000491431300017",
@@ -11206,7 +11206,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 199
+      "index": 195
     },
     {
       "uid": "WOS:000496275400005",
@@ -11236,7 +11236,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 198
+      "index": 194
     },
     {
       "uid": "WOS:000481578000016",
@@ -11278,7 +11278,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 197
+      "index": 193
     },
     {
       "uid": "WOS:000467387200137",
@@ -11320,7 +11320,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 196
+      "index": 192
     },
     {
       "uid": "WOS:000465486100035",
@@ -11350,7 +11350,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 195
+      "index": 191
     },
     {
       "uid": "WOS:000458710300031",
@@ -11390,7 +11390,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 194
+      "index": 190
     },
     {
       "uid": "WOS:000453616800035",
@@ -11427,7 +11427,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 193
+      "index": 189
     },
     {
       "uid": "WOS:000453616800016",
@@ -11464,7 +11464,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 192
+      "index": 188
     },
     {
       "uid": "WOS:000455544800012",
@@ -11499,7 +11499,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 191
+      "index": 187
     },
     {
       "uid": "WOS:000436459800015",
@@ -11534,7 +11534,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 190
+      "index": 186
     },
     {
       "uid": "WOS:000445439900043",
@@ -11569,7 +11569,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 189
+      "index": 185
     },
     {
       "uid": "WOS:000443924100095",
@@ -11604,7 +11604,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 188
+      "index": 184
     },
     {
       "uid": "WOS:000440127000009",
@@ -11639,7 +11639,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 187
+      "index": 183
     },
     {
       "uid": "WOS:000454842000040",
@@ -11679,7 +11679,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 186
+      "index": 182
     },
     {
       "uid": "WOS:000449941800004",
@@ -11719,7 +11719,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 185
+      "index": 181
     },
     {
       "uid": "WOS:000444600300105",
@@ -11759,7 +11759,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 184
+      "index": 180
     },
     {
       "uid": "WOS:000441872300134",
@@ -11804,7 +11804,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 183
+      "index": 179
     },
     {
       "uid": "WOS:000453914100013",
@@ -11844,7 +11844,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 182
+      "index": 178
     },
     {
       "uid": "WOS:000430690200007",
@@ -11879,7 +11879,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 181
+      "index": 177
     },
     {
       "uid": "WOS:000426298900041",
@@ -11909,7 +11909,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 180
+      "index": 176
     },
     {
       "uid": "WOS:000425549300021",
@@ -11949,7 +11949,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 179
+      "index": 175
     },
     {
       "uid": "WOS:000430700500031",
@@ -11991,7 +11991,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 178
+      "index": 174
     },
     {
       "uid": "WOS:000423643800026",
@@ -12021,7 +12021,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 177
+      "index": 173
     },
     {
       "uid": "WOS:000424719300005",
@@ -12063,7 +12063,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 176
+      "index": 172
     },
     {
       "uid": "WOS:000424719300016",
@@ -12101,7 +12101,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 175
+      "index": 171
     },
     {
       "uid": "WOS:000437667800009",
@@ -12146,7 +12146,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Adv. Energy Mater."
       ],
-      "index": 174
+      "index": 170
     },
     {
       "uid": "WOS:000432795500090",
@@ -12186,7 +12186,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 173
+      "index": 169
     },
     {
       "uid": "WOS:000439009400005",
@@ -12231,7 +12231,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 172
+      "index": 168
     },
     {
       "uid": "WOS:000493332100003",
@@ -12266,7 +12266,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 171
+      "index": 167
     },
     {
       "uid": "WOS:000435588600086",
@@ -12296,7 +12296,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 170
+      "index": 166
     },
     {
       "uid": "WOS:000419675700010",
@@ -12336,7 +12336,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 169
+      "index": 165
     },
     {
       "uid": "WOS:000423483200015",
@@ -12376,7 +12376,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 168
+      "index": 164
     },
     {
       "uid": "WOS:000417068300060",
@@ -12416,7 +12416,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 167
+      "index": 163
     },
     {
       "uid": "WOS:000419831600049",
@@ -12451,7 +12451,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 166
+      "index": 162
     },
     {
       "uid": "WOS:000423968600045",
@@ -12481,42 +12481,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 165
-    },
-    {
-      "uid": "WOS:000468045100157",
-      "title": "Co3O4 nanoparticles decorated Ag3PO4 as heterostructure for improving solar-light-driven photocatalysis",
-      "authors": "Hanxiang Chen, Zhenzhen Zhao, Zhigang Chen, Jianjian Yi, Kaixiang Xia, <strong>Hui Xu</strong>, Mindong Chen, Huaming Li",
-      "journal": "2018 First International Conference on Environment Prevention and Pollution Control Technology (Eppct 2018)",
-      "year": 2018,
-      "year_group": "2018",
-      "date": "2018-JAN",
-      "volume": "199",
-      "issue": "",
-      "page": "032087",
-      "doi": "10.1088/1755-1315/199/3/032087",
-      "url": "https://doi.org/10.1088/1755-1315/199/3/032087",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000468045100157&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 2,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        },
-        {
-          "id": "c3n4_2d",
-          "name_cn": "碳氮材料与二维半导体",
-          "name_en": "Carbon Nitride & 2D Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 164
+      "index": 161
     },
     {
       "uid": "WOS:000422862800005",
@@ -12532,7 +12497,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1039/c7qi00513j",
       "url": "https://doi.org/10.1039/c7qi00513j",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000422862800005&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 44,
+      "citations": 45,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -12551,7 +12516,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 163
+      "index": 160
     },
     {
       "uid": "WOS:000412957200037",
@@ -12598,7 +12563,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 162
+      "index": 159
     },
     {
       "uid": "WOS:000451862900144",
@@ -12628,7 +12593,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 161
+      "index": 158
     },
     {
       "uid": "WOS:000418729500062",
@@ -12663,7 +12628,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 160
+      "index": 157
     },
     {
       "uid": "WOS:000454751200008",
@@ -12703,7 +12668,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 159
+      "index": 156
     },
     {
       "uid": "WOS:000453488900064",
@@ -12743,7 +12708,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 158
+      "index": 155
     },
     {
       "uid": "WOS:000452114200021",
@@ -12778,7 +12743,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 157
+      "index": 154
     },
     {
       "uid": "WOS:000429285800078",
@@ -12794,7 +12759,7 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "10.1021/acssuschemeng.7b04792",
       "url": "https://doi.org/10.1021/acssuschemeng.7b04792",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000429285800078&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 159,
+      "citations": 160,
       "is_first_author": false,
       "is_corr_author": false,
       "is_first_or_corr": false,
@@ -12818,7 +12783,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 156
+      "index": 153
     },
     {
       "uid": "WOS:000430989300022",
@@ -12860,7 +12825,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 155
+      "index": 152
     },
     {
       "uid": "WOS:000428290700012",
@@ -12895,7 +12860,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 154
+      "index": 151
     },
     {
       "uid": "WOS:000409410000010",
@@ -12940,7 +12905,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Adv. Energy Mater."
       ],
-      "index": 153
+      "index": 150
     },
     {
       "uid": "WOS:000411998800004",
@@ -12970,7 +12935,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 152
+      "index": 149
     },
     {
       "uid": "WOS:000408697300017",
@@ -13005,7 +12970,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 151
+      "index": 148
     },
     {
       "uid": "WOS:000406565200012",
@@ -13045,7 +13010,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 150
+      "index": 147
     },
     {
       "uid": "WOS:000427008300015",
@@ -13075,7 +13040,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 149
+      "index": 146
     },
     {
       "uid": "WOS:000412378500080",
@@ -13110,7 +13075,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 148
+      "index": 145
     },
     {
       "uid": "WOS:000413145500007",
@@ -13150,7 +13115,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 147
+      "index": 144
     },
     {
       "uid": "WOS:000395496900006",
@@ -13185,7 +13150,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 146
+      "index": 143
     },
     {
       "uid": "WOS:000402913400013",
@@ -13225,7 +13190,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 145
+      "index": 142
     },
     {
       "uid": "WOS:000399510900025",
@@ -13255,7 +13220,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 144
+      "index": 141
     },
     {
       "uid": "WOS:000388052100012",
@@ -13297,7 +13262,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 143
+      "index": 140
     },
     {
       "uid": "WOS:000396946800043",
@@ -13339,7 +13304,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 142
+      "index": 139
     },
     {
       "uid": "WOS:000402972900014",
@@ -13383,7 +13348,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AFM"
       ],
-      "index": 141
+      "index": 138
     },
     {
       "uid": "WOS:000403339900021",
@@ -13418,7 +13383,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 140
+      "index": 137
     },
     {
       "uid": "WOS:000401201400064",
@@ -13458,7 +13423,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 139
+      "index": 136
     },
     {
       "uid": "WOS:000418378100042",
@@ -13493,7 +13458,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 138
+      "index": 135
     },
     {
       "uid": "WOS:000407442000066",
@@ -13528,7 +13493,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 137
+      "index": 134
     },
     {
       "uid": "WOS:000406104300064",
@@ -13563,7 +13528,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 136
+      "index": 133
     },
     {
       "uid": "WOS:000403668900038",
@@ -13598,7 +13563,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 135
+      "index": 132
     },
     {
       "uid": "WOS:000401525700072",
@@ -13628,7 +13593,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 134
+      "index": 131
     },
     {
       "uid": "WOS:000412606000075",
@@ -13658,7 +13623,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 133
+      "index": 130
     },
     {
       "uid": "WOS:000407983000017",
@@ -13705,7 +13670,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 132
+      "index": 129
     },
     {
       "uid": "WOS:000418003100014",
@@ -13735,7 +13700,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 131
+      "index": 128
     },
     {
       "uid": "WOS:000407781200015",
@@ -13769,7 +13734,7 @@ window.XH_PUBLICATIONS_DATA = {
         "代表作",
         "AFM"
       ],
-      "index": 130
+      "index": 127
     },
     {
       "uid": "WOS:000401677300020",
@@ -13799,7 +13764,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 129
+      "index": 126
     },
     {
       "uid": "WOS:000384910500017",
@@ -13844,7 +13809,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Nano Energy"
       ],
-      "index": 128
+      "index": 125
     },
     {
       "uid": "WOS:000388318600013",
@@ -13879,7 +13844,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 127
+      "index": 124
     },
     {
       "uid": "WOS:000380803600001",
@@ -13914,7 +13879,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 126
+      "index": 123
     },
     {
       "uid": "WOS:000395427600014",
@@ -13954,7 +13919,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 125
+      "index": 122
     },
     {
       "uid": "WOS:000371916800011",
@@ -13989,7 +13954,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 124
+      "index": 121
     },
     {
       "uid": "WOS:000372573000006",
@@ -14029,7 +13994,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 123
+      "index": 120
     },
     {
       "uid": "WOS:000366944300008",
@@ -14064,7 +14029,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 122
+      "index": 119
     },
     {
       "uid": "WOS:000373224200006",
@@ -14104,7 +14069,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 121
+      "index": 118
     },
     {
       "uid": "WOS:000373163100018",
@@ -14144,7 +14109,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 120
+      "index": 117
     },
     {
       "uid": "WOS:000371371600018",
@@ -14179,7 +14144,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 119
+      "index": 116
     },
     {
       "uid": "WOS:000371939500017",
@@ -14227,7 +14192,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 118
+      "index": 115
     },
     {
       "uid": "WOS:000379942400005",
@@ -14262,7 +14227,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 117
+      "index": 114
     },
     {
       "uid": "WOS:000366941900014",
@@ -14297,7 +14262,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 116
+      "index": 113
     },
     {
       "uid": "WOS:000366943200040",
@@ -14342,7 +14307,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 115
+      "index": 112
     },
     {
       "uid": "WOS:000382189800006",
@@ -14382,7 +14347,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 114
+      "index": 111
     },
     {
       "uid": "WOS:000389708700089",
@@ -14422,7 +14387,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 113
+      "index": 110
     },
     {
       "uid": "WOS:000382539600106",
@@ -14457,7 +14422,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 112
+      "index": 109
     },
     {
       "uid": "WOS:000375270600075",
@@ -14492,7 +14457,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 111
+      "index": 108
     },
     {
       "uid": "WOS:000369515500006",
@@ -14527,7 +14492,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 110
+      "index": 107
     },
     {
       "uid": "WOS:000369508800024",
@@ -14562,7 +14527,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 109
+      "index": 106
     },
     {
       "uid": "WOS:000373993600055",
@@ -14597,7 +14562,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 108
+      "index": 105
     },
     {
       "uid": "WOS:000372425600037",
@@ -14632,7 +14597,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 107
+      "index": 104
     },
     {
       "uid": "WOS:000365367000049",
@@ -14667,7 +14632,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 106
+      "index": 103
     },
     {
       "uid": "WOS:000386746100015",
@@ -14707,7 +14672,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 105
+      "index": 102
     },
     {
       "uid": "WOS:000384033100045",
@@ -14747,7 +14712,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 104
+      "index": 101
     },
     {
       "uid": "WOS:000364256000024",
@@ -14795,7 +14760,7 @@ window.XH_PUBLICATIONS_DATA = {
         "ESI Top 1%",
         "Appl. Catal. B"
       ],
-      "index": 103
+      "index": 100
     },
     {
       "uid": "WOS:000382343500002",
@@ -14832,7 +14797,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 102
+      "index": 99
     },
     {
       "uid": "WOS:000359873700077",
@@ -14867,7 +14832,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 101
+      "index": 98
     },
     {
       "uid": "WOS:000361774100100",
@@ -14907,7 +14872,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 100
+      "index": 97
     },
     {
       "uid": "WOS:000353097900015",
@@ -14937,7 +14902,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 99
+      "index": 96
     },
     {
       "uid": "WOS:000368536100007",
@@ -14967,7 +14932,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 98
+      "index": 95
     },
     {
       "uid": "WOS:000350145700023",
@@ -15012,7 +14977,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 97
+      "index": 94
     },
     {
       "uid": "WOS:000351126300009",
@@ -15052,7 +15017,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 96
+      "index": 93
     },
     {
       "uid": "WOS:000352747200007",
@@ -15094,7 +15059,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 95
+      "index": 92
     },
     {
       "uid": "WOS:000353851900011",
@@ -15131,7 +15096,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 94
+      "index": 91
     },
     {
       "uid": "WOS:000358129400023",
@@ -15173,7 +15138,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 93
+      "index": 90
     },
     {
       "uid": "WOS:000358786400035",
@@ -15208,7 +15173,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 92
+      "index": 89
     },
     {
       "uid": "WOS:000365952200040",
@@ -15248,7 +15213,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 91
+      "index": 88
     },
     {
       "uid": "WOS:000364907300040",
@@ -15283,7 +15248,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 90
+      "index": 87
     },
     {
       "uid": "WOS:000363417900035",
@@ -15318,7 +15283,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 89
+      "index": 86
     },
     {
       "uid": "WOS:000360445500040",
@@ -15353,7 +15318,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 88
+      "index": 85
     },
     {
       "uid": "WOS:000357805500085",
@@ -15388,7 +15353,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 87
+      "index": 84
     },
     {
       "uid": "WOS:000354445900020",
@@ -15423,7 +15388,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 86
+      "index": 83
     },
     {
       "uid": "WOS:000351494800081",
@@ -15458,7 +15423,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 85
+      "index": 82
     },
     {
       "uid": "WOS:000356862900024",
@@ -15493,7 +15458,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 84
+      "index": 81
     },
     {
       "uid": "WOS:000357106400066",
@@ -15523,7 +15488,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 83
+      "index": 80
     },
     {
       "uid": "WOS:000352271900034",
@@ -15553,7 +15518,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 82
+      "index": 79
     },
     {
       "uid": "WOS:000349403100018",
@@ -15588,7 +15553,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 81
+      "index": 78
     },
     {
       "uid": "WOS:000345183700017",
@@ -15623,7 +15588,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 80
+      "index": 77
     },
     {
       "uid": "WOS:000366880400002",
@@ -15663,7 +15628,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 79
+      "index": 76
     },
     {
       "uid": "WOS:000345749500054",
@@ -15693,7 +15658,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 78
+      "index": 75
     },
     {
       "uid": "WOS:000354028700010",
@@ -15728,7 +15693,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 77
+      "index": 74
     },
     {
       "uid": "WOS:000350930300016",
@@ -15768,7 +15733,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 76
+      "index": 73
     },
     {
       "uid": "WOS:000340689000001",
@@ -15803,7 +15768,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 75
+      "index": 72
     },
     {
       "uid": "WOS:000335873900044",
@@ -15838,7 +15803,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 74
+      "index": 71
     },
     {
       "uid": "WOS:000340328600020",
@@ -15878,7 +15843,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 73
+      "index": 70
     },
     {
       "uid": "WOS:000333795100008",
@@ -15915,7 +15880,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 72
+      "index": 69
     },
     {
       "uid": "WOS:000335201800051",
@@ -15960,7 +15925,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 71
+      "index": 68
     },
     {
       "uid": "WOS:000325234500111",
@@ -16000,7 +15965,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 70
+      "index": 67
     },
     {
       "uid": "WOS:000327493400086",
@@ -16035,7 +16000,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 69
+      "index": 66
     },
     {
       "uid": "WOS:000342079200026",
@@ -16072,7 +16037,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 68
+      "index": 65
     },
     {
       "uid": "WOS:000350868800004",
@@ -16107,7 +16072,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 67
+      "index": 64
     },
     {
       "uid": "WOS:000341287500042",
@@ -16147,7 +16112,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 66
+      "index": 63
     },
     {
       "uid": "WOS:000342757600026",
@@ -16182,7 +16147,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 65
+      "index": 62
     },
     {
       "uid": "WOS:000333101600022",
@@ -16229,7 +16194,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 64
+      "index": 61
     },
     {
       "uid": "WOS:000331247500016",
@@ -16266,7 +16231,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "JMCA"
       ],
-      "index": 63
+      "index": 60
     },
     {
       "uid": "WOS:000332470000042",
@@ -16301,7 +16266,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 62
+      "index": 59
     },
     {
       "uid": "WOS:000330800700031",
@@ -16331,7 +16296,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 61
+      "index": 58
     },
     {
       "uid": "WOS:000333205200066",
@@ -16366,7 +16331,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 60
+      "index": 57
     },
     {
       "uid": "WOS:000327547000012",
@@ -16401,7 +16366,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 59
+      "index": 56
     },
     {
       "uid": "WOS:000330041400025",
@@ -16441,37 +16406,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 58
-    },
-    {
-      "uid": "WOS:000345507300062",
-      "title": "A Self-adaptive Reliable Packet Transmission Scheme for Wireless Mesh Networks",
-      "authors": "Wenze Shi, Takeshi Ikenaga, Daiki Nobayashi, Xinchun Yin, <strong>Hui Xu</strong>",
-      "journal": "Algorithms and Architectures for Parallel Processing, Ica3pp 2014, Pt I",
-      "year": 2014,
-      "year_group": "2014及以前",
-      "date": "2014-JAN",
-      "volume": "8630",
-      "issue": "",
-      "page": "781-793",
-      "doi": "",
-      "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000345507300062&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000345507300062&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 0,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "materials",
-          "name_cn": "功能材料与基础研究",
-          "name_en": "Advanced Functional Materials"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 57
+      "index": 55
     },
     {
       "uid": "WOS:000330974800005",
@@ -16506,7 +16441,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 56
+      "index": 54
     },
     {
       "uid": "WOS:000345469700075",
@@ -16541,7 +16476,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 55
+      "index": 53
     },
     {
       "uid": "WOS:000337876000090",
@@ -16576,7 +16511,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 54
+      "index": 52
     },
     {
       "uid": "WOS:000337553800016",
@@ -16621,7 +16556,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 53
+      "index": 51
     },
     {
       "uid": "WOS:000337015200045",
@@ -16656,7 +16591,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 52
+      "index": 50
     },
     {
       "uid": "WOS:000340564700006",
@@ -16696,7 +16631,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 51
+      "index": 49
     },
     {
       "uid": "WOS:000331069300042",
@@ -16731,7 +16666,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 50
+      "index": 48
     },
     {
       "uid": "WOS:000333720000005",
@@ -16768,7 +16703,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 49
+      "index": 47
     },
     {
       "uid": "WOS:000326416900061",
@@ -16808,7 +16743,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 48
+      "index": 46
     },
     {
       "uid": "WOS:000323601700005",
@@ -16843,7 +16778,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 47
+      "index": 45
     },
     {
       "uid": "WOS:000325601000012",
@@ -16885,7 +16820,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Chin. J. Catal."
       ],
-      "index": 46
+      "index": 44
     },
     {
       "uid": "WOS:000317581700024",
@@ -16920,7 +16855,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 45
+      "index": 43
     },
     {
       "uid": "WOS:000315251000012",
@@ -16960,7 +16895,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 44
+      "index": 42
     },
     {
       "uid": "WOS:000313383300011",
@@ -17000,7 +16935,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 43
+      "index": 41
     },
     {
       "uid": "WOS:000312689500021",
@@ -17042,7 +16977,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "Appl. Catal. B"
       ],
-      "index": 42
+      "index": 40
     },
     {
       "uid": "WOS:000326056600158",
@@ -17077,7 +17012,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 41
+      "index": 39
     },
     {
       "uid": "WOS:000325554400053",
@@ -17117,7 +17052,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 40
+      "index": 38
     },
     {
       "uid": "WOS:000317583000028",
@@ -17152,7 +17087,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 39
+      "index": 37
     },
     {
       "uid": "WOS:000318792400015",
@@ -17187,7 +17122,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 38
+      "index": 36
     },
     {
       "uid": "WOS:000319555400013",
@@ -17222,7 +17157,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 37
+      "index": 35
     },
     {
       "uid": "WOS:000316803500011",
@@ -17252,7 +17187,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 36
+      "index": 34
     },
     {
       "uid": "WOS:000326746000042",
@@ -17287,7 +17222,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 35
+      "index": 33
     },
     {
       "uid": "WOS:000325819300002",
@@ -17327,7 +17262,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 34
+      "index": 32
     },
     {
       "uid": "WOS:000312763800020",
@@ -17362,7 +17297,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 33
+      "index": 31
     },
     {
       "uid": "WOS:000327184100024",
@@ -17397,7 +17332,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 32
+      "index": 30
     },
     {
       "uid": "WOS:000326458700014",
@@ -17447,7 +17382,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 31
+      "index": 29
     },
     {
       "uid": "WOS:000307797900004",
@@ -17482,7 +17417,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 30
+      "index": 28
     },
     {
       "uid": "WOS:000313919300008",
@@ -17512,7 +17447,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 29
+      "index": 27
     },
     {
       "uid": "WOS:000301057900006",
@@ -17542,7 +17477,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 28
+      "index": 26
     },
     {
       "uid": "WOS:000301083800024",
@@ -17572,7 +17507,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 27
+      "index": 25
     },
     {
       "uid": "WOS:000311243600002",
@@ -17607,7 +17542,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 26
+      "index": 24
     },
     {
       "uid": "WOS:000313859000020",
@@ -17642,7 +17577,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 25
+      "index": 23
     },
     {
       "uid": "WOS:000308562200028",
@@ -17677,7 +17612,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 24
+      "index": 22
     },
     {
       "uid": "WOS:000301032100002",
@@ -17712,7 +17647,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 23
+      "index": 21
     },
     {
       "uid": "WOS:000306533600023",
@@ -17747,7 +17682,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 22
+      "index": 20
     },
     {
       "uid": "WOS:000293826800035",
@@ -17782,42 +17717,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 21
-    },
-    {
-      "uid": "WOS:000303423600276",
-      "title": "Photocatalytic degradation of methylene blue over Co-Ag3VO4 under visible light irradiation",
-      "authors": "Shuowiei Zhao, <strong>Hui Xu</strong>, Huaming Li, Yuanguo Xu",
-      "journal": "Advanced Materials and Structures, Pts 1 and 2",
-      "year": 2011,
-      "year_group": "2014及以前",
-      "date": "2011-JAN",
-      "volume": "335-336",
-      "issue": "",
-      "page": "1385-+",
-      "doi": "10.4028/www.scientific.net/amr.335-336.1385",
-      "url": "https://doi.org/10.4028/www.scientific.net/amr.335-336.1385",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000303423600276&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 4,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        },
-        {
-          "id": "env",
-          "name_cn": "环境催化",
-          "name_en": "Environmental Catalysis"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 20
+      "index": 19
     },
     {
       "uid": "WOS:000289895300016",
@@ -17857,7 +17757,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 19
+      "index": 18
     },
     {
       "uid": "WOS:000286499700005",
@@ -17892,7 +17792,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 18
+      "index": 17
     },
     {
       "uid": "WOS:000292627200006",
@@ -17927,7 +17827,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 17
+      "index": 16
     },
     {
       "uid": "WOS:000287570100017",
@@ -17957,7 +17857,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 16
+      "index": 15
     },
     {
       "uid": "WOS:000286485600049",
@@ -17992,7 +17892,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 15
+      "index": 14
     },
     {
       "uid": "WOS:000295351500004",
@@ -18027,7 +17927,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 14
+      "index": 13
     },
     {
       "uid": "WOS:000289217000022",
@@ -18057,7 +17957,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 13
+      "index": 12
     },
     {
       "uid": "WOS:000282866000007",
@@ -18092,7 +17992,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 12
+      "index": 11
     },
     {
       "uid": "WOS:000276938100002",
@@ -18127,7 +18027,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 11
+      "index": 10
     },
     {
       "uid": "WOS:000278171000006",
@@ -18169,7 +18069,7 @@ window.XH_PUBLICATIONS_DATA = {
       "badges": [
         "CEJ"
       ],
-      "index": 10
+      "index": 9
     },
     {
       "uid": "WOS:000285076900005",
@@ -18204,7 +18104,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 9
+      "index": 8
     },
     {
       "uid": "WOS:000278744500123",
@@ -18239,7 +18139,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 8
+      "index": 7
     },
     {
       "uid": "WOS:000277581700022",
@@ -18269,7 +18169,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 7
+      "index": 6
     },
     {
       "uid": "WOS:000271757300004",
@@ -18309,7 +18209,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 6
+      "index": 5
     },
     {
       "uid": "WOS:000272396300004",
@@ -18339,7 +18239,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 5
+      "index": 4
     },
     {
       "uid": "WOS:000253664600009",
@@ -18379,7 +18279,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 4
+      "index": 3
     },
     {
       "uid": "WOS:000245364300005",
@@ -18419,7 +18319,7 @@ window.XH_PUBLICATIONS_DATA = {
       "is_selected": false,
       "is_esi": false,
       "badges": [],
-      "index": 3
+      "index": 2
     },
     {
       "uid": "WOS:000207781604676",
@@ -18435,46 +18335,6 @@ window.XH_PUBLICATIONS_DATA = {
       "doi": "",
       "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000207781604676&DestLinkType=FullRecord&DestApp=WOS_CPL",
       "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000207781604676&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "citations": 0,
-      "is_first_author": false,
-      "is_corr_author": false,
-      "is_first_or_corr": false,
-      "topics": [
-        {
-          "id": "photocat",
-          "name_cn": "光催化",
-          "name_en": "Photocatalysis"
-        },
-        {
-          "id": "c3n4_2d",
-          "name_cn": "碳氮材料与二维半导体",
-          "name_en": "Carbon Nitride & 2D Materials"
-        },
-        {
-          "id": "env",
-          "name_cn": "环境催化",
-          "name_en": "Environmental Catalysis"
-        }
-      ],
-      "is_selected": false,
-      "is_esi": false,
-      "badges": [],
-      "index": 2
-    },
-    {
-      "uid": "WOS:000243039600010",
-      "title": "Photodegradation of methylene blue over Ag-deposited BiVO4 under VU irradiation",
-      "authors": "Chundu Wu, <strong>Hui Xu</strong>, Huaming Li, Jinyu Chu, Ning Li, Yongsheng Yan, Changsheng Li",
-      "journal": "Progress of Green Oxidation/Reduction Technologies",
-      "year": 2006,
-      "year_group": "2014及以前",
-      "date": "2006-JAN",
-      "volume": "",
-      "issue": "",
-      "page": "41-44",
-      "doi": "",
-      "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000243039600010&DestLinkType=FullRecord&DestApp=WOS_CPL",
-      "wos_link": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=lap-publications-sync&SrcAuth=WosAPI&KeyUT=WOS:000243039600010&DestLinkType=FullRecord&DestApp=WOS_CPL",
       "citations": 0,
       "is_first_author": false,
       "is_corr_author": false,
